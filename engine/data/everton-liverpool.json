@@ -1,0 +1,41 @@
+{
+ "slug": "everton-liverpool",
+ "template": "tpl_quiz.html",
+ "home": "Everton",
+ "away": "Liverpool",
+ "code": {
+  "home": "EVE",
+  "away": "LIV"
+ },
+ "colors": {
+  "home": "#003399",
+  "away": "#c8102e"
+ },
+ "league": "Premier League",
+ "when": "Sun 29 Nov · 12:00 UTC",
+ "url": "https://varim.net/predictions/everton-vs-liverpool-2026-11-29-1325416264/",
+ "probs": [
+  34,
+  27,
+  39
+ ],
+ "over25": 45,
+ "btts": 50,
+ "clue": "Both teams score",
+ "score": "1-1",
+ "scorePct": "12.9",
+ "others": [
+  [
+   "0-1",
+   "10.8"
+  ],
+  [
+   "1-0",
+   "10.0"
+  ],
+  [
+   "0-0",
+   "8.5"
+  ]
+ ]
+}

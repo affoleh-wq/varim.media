@@ -151,3 +151,7 @@
 
 ## Напоминание для баннеров итогов (28.11)
 - В баннере Forest–Chelsea 27.11 стояли хештеги команд (#NFFC #CFC) — НЕЛЬЗЯ. Только лига + #football #soccer #fulltime.
+
+## Итоги на 2026-11-29
+- Everton – Liverpool · Premier League · KO 2026-11-29 12:00 UTC · code EVE/LIV · colors #003399/#c8102e · venue Hill Dickinson Stadium · модель 34/27/39, pick Liverpool 39%, точный 1-1 · pinLink https://varim.net/predictions/everton-vs-liverpool-2026-11-29-1325416264/
+- Arsenal – Manchester City · Premier League · KO 2026-11-29 16:30 UTC · code ARS/MCI · colors #ef0107/#5fa8d8 · venue Emirates · модель 41/26/33, pick Arsenal 41%, точный 1-1 · pinLink https://varim.net/predictions/arsenal-vs-manchester-city-2026-11-29-1325413711/
