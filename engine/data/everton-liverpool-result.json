@@ -1,0 +1,17 @@
+{
+ "slug": "everton-liverpool-result",
+ "home": "Everton",
+ "away": "Liverpool",
+ "code": {"home": "EVE", "away": "LIV"},
+ "colors": {"home": "#003399", "away": "#c8102e"},
+ "league": "Premier League",
+ "round": "Matchday 12",
+ "venue": "Hill Dickinson Stadium",
+ "date": "29 Nov 2026",
+ "final": "1-1",
+ "probs": [34, 27, 39],
+ "pick": "Liverpool",
+ "pickOk": false,
+ "score": "1-1",
+ "story": {"short": "Merseyside derby ends level · exact score called"}
+}
