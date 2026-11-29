@@ -1,0 +1,17 @@
+{
+ "slug": "arsenal-mancity-result",
+ "home": "Arsenal",
+ "away": "Man\u00a0City",
+ "code": {"home": "ARS", "away": "MCI"},
+ "colors": {"home": "#ef0107", "away": "#5fa8d8"},
+ "league": "Premier League",
+ "round": "Matchday 12",
+ "venue": "Emirates Stadium",
+ "date": "29 Nov 2026",
+ "final": "2-2",
+ "probs": [41, 26, 33],
+ "pick": "Arsenal",
+ "pickOk": false,
+ "score": "1-1",
+ "story": {"short": "Timber's late equaliser earns Arsenal a point"}
+}
