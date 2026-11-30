@@ -3,14 +3,21 @@
 Обновляет вечерний отчёт, читает утренняя задача. Держать коротким: не больше ~80 строк.
 Каждый день вечерний отчёт переписывает разделы «Правила на завтра» и «Счёт форматов», а в «Журнал» добавляет одну строку сверху.
 
+## Неделя до 2026-12-06 — правила (недельный отчёт 23–29.11, reports/week-2026-11-23.md)
+1. **Verdict — только TikTok (1–2 в неделю), в IG не публиковать.** IG 18 просм., пропуск 96%; TikTok 117. Второй слот IG — Score Quiz или 3 Stats.
+2. **3 Stats — первая секунда как у Quiz** (вопрос/слот счёта в 1-м кадре, статистика со 2-й с). Цель IG: пропуск ≤ 85% (сейчас 88.0%), ср. время ≥ 3 с (сейчас 2.0). Quiz цель уже держит: 79.6%, 3.3 с.
+3. **Баннер итога в ленту IG — только Reel 8 с** (`engine/slideshow.sh` из result_feed.jpg). Фото — только IG Story, Threads, Pinterest. 17 фото-баннеров = 41 просмотр (2.4). Цель ≥ 15 на итог.
+4. **Каждая карусель → видео-слайдшоу в TikTok в тот же день** (тест 23.11 — 112, порог 100+ пройден; сделано 1 из 4).
+5. **Threads: до 2 превью в день.** Превью 7.5 = итоги 7.1. Первая строка — факт-контраст («United are 19th…», «Chelsea lost 4–1 at home…» — 13–16), не «Exact score, called» (0–1).
+
 ## Правила на завтра (утренняя задача применяет их и перечисляет в сообщении на согласование)
 
 1. **Публиковать каждый день** (новое 22.11): 22.11 не вышло ни одного поста — потерян день теста. Если к 12:00 нет «да» от пользователя, отправить повторное напоминание с готовым планом.
 2. **График:** первый матч — сразу после «да» (≈+10 мин), следующие — через 1 час. Внутри часа: TikTok + IG Reel → +5 мин IG Story → +15 мин Threads → +30 мин Pinterest. **Ограничение «не раньше 17:00» снято 22.11:** за ~32 ч дневные рилсы 21.11 (58/77, сред. 67.5) догнали вечерние 20.11 (48–94, сред. 68.7) — время влияет только на скорость набора.
 3. **Первая секунда — движение** (шаблоны обновлены 22.11, ещё не публиковались): tpl_quiz (счёт-слот, щиты влетают) и tpl_top3 (крупная дуэль щитов, прогресс-бар). Завтра выпустить 1 Score Quiz + 1 3 Stats на новых шаблонах. Проверка: IG пропуск 3 с < 85% (сейчас Quiz 81.9%, 3 Stats 88.8%).
 4. **Итоги матчей в IG — Reel 7–12 с, не фото** (с 21.11, не сделано): 7 фото-итогов — 2.0 просмотра в среднем, рилсы — 28–90. Картинка — только IG Story, Threads, Pinterest.
-5. **Матчи и форматы:** только топ-лиги Европы (+ Лига чемпионов), Бразилия — только если их нет (топ-лиги 48–94 vs Бразилия 14–50). Score Quiz — минимум 1 в день (IG 90, лучший пропуск). 3 Stats — максимум 1 (TikTok 124, лучший там). Verdict 12 — не больше 1 (IG 28). **TikTok — только видео:** фото-карусель итогов 27 против 114–122 у видео того же дня.
-6. **Threads — итоги с цифрой/утверждением в первой строке, превью максимум 1 в день:** итоги 13.0 (7) vs превью 3.1 (14); «Exact score, called 🎯 Lazio 3–0» — 51. Только картинки. TikTok — правила модерации ниже.
+5. **Матчи и форматы:** только топ-лиги Европы (+ Лига чемпионов), Бразилия — только если их нет (топ-лиги 48–94 vs Бразилия 14–50). Score Quiz — минимум 1 в день (IG 90, лучший пропуск). 3 Stats — максимум 1 (TikTok 124, лучший там). Verdict 12 — не больше 1 (IG 28) (отменено: с 30.11 Verdict только в TikTok, IG 18 / пропуск 96% за неделю 23–29.11). **TikTok — только видео:** фото-карусель итогов 27 против 114–122 у видео того же дня.
+6. (отменено: неделя 23–29.11 — превью 7.5 = итоги 7.1, «Exact score, called» 0–1; см. «Неделя до 2026-12-06» п.5) ~~**Threads — итоги с цифрой/утверждением в первой строке, превью максимум 1 в день:**~~ итоги 13.0 (7) vs превью 3.1 (14); «Exact score, called 🎯 Lazio 3–0» — 51. Только картинки. TikTok — правила модерации ниже.
 
 Снято 22.11: «рилсы-превью не раньше 17:00» (см. п.2), «проверить, что TikTok-пост появился» — посты 21.11 появились. Снято 21.11: «вопрос в первой строке Threads», «хук крупно в 1-м кадре» как достаточная мера.
 
@@ -95,10 +102,6 @@
 - Баннеры итогов — отдельная задача «Баннеры итогов VARiM» (20:17 и 00:17), матчи берёт из разделов «## Итоги на …».
 - Отчёт — раз в неделю (понедельник 10:41), не ежедневно. Ежедневно пользователь смотрит сам.
 
-## Итоги на 2026-11-24
-- Arsenal – Dortmund · Champions League · KO 2026-11-24 20:00 UTC · code ARS/BVB · colors #db0007/#e8c800 · модель 42/28/30, pick Arsenal 42%, точный 1-1 · pinLink https://varim.net/predictions/arsenal-vs-borussia-dortmund-2026-11-24-1391905745/ · venue Emirates Stadium
-- Man City – Napoli · Champions League · KO 2026-11-24 20:00 UTC · code MCI/NAP · colors #4f97cf/#0b3c8c · модель 64/19/16, pick Man City 64%, точный 2-1 · pinLink https://varim.net/predictions/manchester-city-vs-napoli-2026-11-24-1391974676/ · venue Etihad Stadium
-
 ## 2026-11-23 — карусели в TikTok как ВИДЕО-слайдшоу (решение пользователя)
 - Фото-карусель в TikTok не публикуем (27 просм.). Вместо неё: `./engine/slideshow.sh <папка со slide_N.jpg> <out.mp4>` → вертикальный ролик ~10 с с музыкой → TikTok как обычное видео (videoCoverMilliseconds 500), через 1–3 ч после карусели в IG.
 - Тест 23.11 17:00 (weekend scorecard 4/9). Если просмотры на уровне обычных роликов (100+) — делать для каждой карусели.
@@ -108,15 +111,6 @@
 - На стопе только тест трендовой музыки (audioConfiguration / ручной звук TikTok не используем).
 - Ритм: ролик 1 (Score Quiz) в 13:00, ролик 2 (3 Stats; Verdict 1–2 раза в неделю; газета 1 раз в неделю) в 17:00; карусель по рубрике дня; баннеры итогов вечером.
 
-## Итоги на 2026-11-24 (дополнение)
-- Galatasaray – Aston Villa · Champions League · KO 2026-11-24 17:45 UTC · code GAL/AVL · colors #a90432/#670e36 · venue RAMS Park · модель 63/18/19, pick Galatasaray 63%, точный 2-1 · pinLink https://varim.net/predictions/galatasaray-vs-aston-villa-2026-11-24-1391953401/
-- Real Madrid – PSV · Champions League · KO 2026-11-24 20:00 UTC · code RMA/PSV · colors #f2f2f2/#e2001a · venue Santiago Bernabéu · модель 43/24/33, pick Real Madrid 43%, точный 1-1 · pinLink https://varim.net/predictions/real-madrid-vs-psv-eindhoven-2026-11-24-1391994249/
-
-## Итоги на 2026-11-25
-- Club Brugge – Liverpool · Champions League · KO 2026-11-25 20:00 UTC · code BRU/LIV · colors #1d4f91/#c8102e · venue Jan Breydel Stadium · модель 55/23/22, pick Club Brugge 55%, точный 1-1 · pinLink https://varim.net/predictions/club-brugge-kv-vs-liverpool-2026-11-25-1391932126/
-- Sporting CP – Man United · Champions League · KO 2026-11-25 20:00 UTC · code SCP/MUN · colors #008057/#da291c · venue Estádio José Alvalade · модель 78/14/8, pick Sporting CP 78%, точный 2-0 · pinLink https://varim.net/predictions/sporting-cp-vs-manchester-united-2026-11-25-1392011269/
-- PSG – Roma · Champions League · KO 2026-11-25 20:00 UTC · code PSG/ROM · colors #004170/#8e1f2f · venue Parc des Princes · модель 68/18/14, pick PSG 68%, точный 2-0 · pinLink https://varim.net/predictions/paris-saint-germain-vs-as-roma-2026-11-25-1391984037/
-
 ## 2026-11-25 — утренняя задача
 - 24.11 и 25.11 утренняя задача завершилась «успешно» за ~6 мин, но ничего не выпустила и не написала. День выпущен вручную из основной сессии (квиз Brugge–Liverpool 13:00, 3 Stats Sporting–United 17:00).
 
@@ -125,16 +119,9 @@
 - Рисунок берётся из таблицы KITS по коду команды (hoops / stripes / band / halves / sash / plain + второй цвет). Для новой команды с полосатой формой — добавь её код в KITS или задай в data `kit: {home:{pat,c2}, away:{pat,c2}}` (в каруселях — `kit: [{pat,c2},{pat,c2}]` в слайде).
 - Светлая основная форма (белый Реал) → тёмный медальон автоматически.
 
-## Итоги на 2026-11-25 (дополнение)
-- Atlético Madrid – Viking · Champions League · KO 2026-11-25 20:00 UTC · code ATM/VIK · colors #cb3524/#1b3f8b · venue Metropolitano · модель 28/26/45, pick Viking 45%, точный 1-1 · pinLink https://varim.net/predictions/atletico-madrid-vs-viking-2026-11-25-1391917659/
-
 ## 2026-11-26 утро — scorecard ЛЧ среды (обещан в карусели 25.11)
 - Карусель «UCL Wednesday: X/9» (как carousel-weekend-scorecard): Slavia–Villarreal (Slavia 79%, 2-0), Sabah–Barcelona (Barça 77%, 0-2), Atlético–Viking (Viking 45%, 1-1), Brugge–Liverpool (Brugge 55%, 1-1), Inter–Stuttgart (Inter 61%, 2-1), Lille–Bayern (Bayern 60%, 0-1), PSG–Roma (PSG 68%, 2-0), Shakhtar–Fenerbahçe (Shakhtar 56%, 1-0), Sporting–Man United (Sporting 78%, 2-0). Счёт — 2 независимых источника. IG + Threads в 12:00.
 - Sabah – Barcelona · Champions League · KO 2026-11-25 17:45 UTC · code SAB/BAR · colors #3a3f4b/#004d98 · модель 8/15/77, pick Barcelona 77%, точный 0-2 · pinLink https://varim.net/predictions/sabah-fa-vs-barcelona-2026-11-25-1391996802/
-
-## Итоги на 2026-11-26
-- Olympiakos – AC Milan · Europa League · KO 2026-11-26 17:45 UTC · code OLY/MIL · colors #d0102c/#1a1a1a · kit home stripes #ffffff, away stripes #d0102c · venue Karaiskakis · модель 70/19/11, pick Olympiakos 70%, точный 2-0 · pinLink https://varim.net/predictions/olympiakos-piraeus-vs-ac-milan-2026-11-26-1392498041/
-- Crystal Palace – Real Sociedad · Europa League · KO 2026-11-26 20:00 UTC · code CRY/RSO · colors #1b458f/#0067b1 · kit home stripes #c4122e, away stripes #ffffff · venue Selhurst Park · модель 29/23/48, pick Real Sociedad 48%, точный 1-1 · pinLink https://varim.net/predictions/crystal-palace-vs-real-sociedad-2026-11-26-1392451236/
 
 ## 2026-11-26 — scorecard ЛЧ 25.11 опубликован: 2/9 (Barça ✓, Inter ✓). Утренняя задача снова ничего не сделала — выпущено вручную.
 
