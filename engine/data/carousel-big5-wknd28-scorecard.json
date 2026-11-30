@@ -1,0 +1,170 @@
+{
+ "slug": "carousel-big5-wknd28-scorecard",
+ "title": "Weekend model check",
+ "date": "28–29 Nov 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kick": "Big 5 · 28–29 Nov",
+   "h1": "Model check",
+   "big": "1<span>/5</span>",
+   "sub": "One winner called, one exact score. A weekend of upsets.",
+   "rows": [
+    {
+     "type": "result",
+     "home": "Hamburg",
+     "final": "0–0",
+     "away": "Bayern",
+     "ok": false,
+     "ko": "Missed"
+    },
+    {
+     "type": "result",
+     "home": "Real Madrid",
+     "final": "1–2",
+     "away": "Alavés",
+     "ok": false,
+     "ko": "Missed"
+    },
+    {
+     "type": "result",
+     "home": "Everton",
+     "final": "1–1",
+     "away": "Liverpool",
+     "ok": false,
+     "ko": "Exact score"
+    },
+    {
+     "type": "result",
+     "home": "Arsenal",
+     "final": "2–2",
+     "away": "Man City",
+     "ok": false,
+     "ko": "Missed"
+    },
+    {
+     "type": "result",
+     "home": "Como",
+     "final": "3–0",
+     "away": "Juventus",
+     "ok": true,
+     "ko": "Called"
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "league": "Serie A",
+   "home": "Como",
+   "away": "Juventus",
+   "code": [
+    "COM",
+    "JUV"
+   ],
+   "colors": {
+    "home": "#0a3d91",
+    "away": "#111111"
+   },
+   "final": "3–0",
+   "ko": "Called",
+   "pick": "Como",
+   "probs": [
+    44,
+    31,
+    25
+   ],
+   "ok": true,
+   "hook": "Called it.<br><span>Como 3–0 Juve.</span>",
+   "hl": "#7fb2ff",
+   "note": "Juventus went down to ten men after five minutes. Nico Paz scored, then Douvikas twice."
+  },
+  {
+   "type": "result",
+   "league": "Premier League",
+   "home": "Everton",
+   "away": "Liverpool",
+   "code": [
+    "EVE",
+    "LIV"
+   ],
+   "colors": {
+    "home": "#003399",
+    "away": "#c8102e"
+   },
+   "final": "1–1",
+   "ko": "Exact score",
+   "pick": "Liverpool",
+   "probs": [
+    34,
+    27,
+    39
+   ],
+   "ok": false,
+   "hook": "1–1.<br><span>Exact score called.</span>",
+   "hl": "#ff6b6b",
+   "note": "The model leaned Liverpool, but its most likely score was 1–1. The derby ended exactly that."
+  },
+  {
+   "type": "result",
+   "league": "La Liga",
+   "home": "Real Madrid",
+   "away": "Alavés",
+   "code": [
+    "RMA",
+    "ALA"
+   ],
+   "colors": {
+    "home": "#ffffff",
+    "away": "#1f4fa3"
+   },
+   "ink": {
+    "0": "#1a1a1a"
+   },
+   "final": "1–2",
+   "ko": "Missed",
+   "pick": "Real Madrid",
+   "probs": [
+    75,
+    15,
+    10
+   ],
+   "ok": false,
+   "hook": "Alavés at 10%.<br><span>Won at the Bernabéu.</span>",
+   "hl": "#ffd84a",
+   "note": "Real came in on five straight wins. Alavés ended the run."
+  },
+  {
+   "type": "result",
+   "league": "Bundesliga",
+   "home": "Hamburg",
+   "away": "Bayern",
+   "code": [
+    "HSV",
+    "BAY"
+   ],
+   "colors": {
+    "home": "#00387b",
+    "away": "#dc052d"
+   },
+   "final": "0–0",
+   "ko": "Missed",
+   "pick": "Bayern",
+   "probs": [
+    3,
+    7,
+    91
+   ],
+   "ok": false,
+   "hook": "91%.<br><span>Still 0–0.</span>",
+   "hl": "#ff5a6a",
+   "note": "The model's most confident call of the weekend. Ten-man Bayern could not score in Hamburg."
+  },
+  {
+   "type": "cta",
+   "h1": "How did<br><span>you do?</span>",
+   "p": "Comment your score from the weekend.<br>New calls every day this week.",
+   "ex": "Model 1/5 · You ?/5",
+   "save": "and follow for this week"
+  }
+ ]
+}

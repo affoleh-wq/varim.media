@@ -1,0 +1,51 @@
+{
+ "slug": "besiktas-galatasaray",
+ "template": "tpl_quiz.html",
+ "home": "Beşiktaş",
+ "away": "Galatasaray",
+ "code": {
+  "home": "BJK",
+  "away": "GAL"
+ },
+ "colors": {
+  "home": "#111111",
+  "away": "#a90432"
+ },
+ "kit": {
+  "home": {
+   "pat": "stripes",
+   "c2": "#ffffff"
+  },
+  "away": {
+   "pat": "halves",
+   "c2": "#fdb912"
+  }
+ },
+ "league": "Süper Lig",
+ "when": "Mon 30 Nov · 18:00 UTC",
+ "url": "https://varim.net/predictions/besiktas-vs-galatasaray-2026-11-30-1348389860/",
+ "probs": [
+  26,
+  23,
+  52
+ ],
+ "over25": 60,
+ "btts": 60,
+ "clue": "Over 2.5 goals",
+ "score": "1-1",
+ "scorePct": "10.4",
+ "others": [
+  [
+   "1-2",
+   "9.7"
+  ],
+  [
+   "0-1",
+   "8.3"
+  ],
+  [
+   "0-2",
+   "7.7"
+  ]
+ ]
+}

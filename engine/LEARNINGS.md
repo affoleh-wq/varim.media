@@ -155,3 +155,9 @@
 ## Итоги на 2026-11-29
 - Everton – Liverpool · Premier League · KO 2026-11-29 12:00 UTC · code EVE/LIV · colors #003399/#c8102e · venue Hill Dickinson Stadium · модель 34/27/39, pick Liverpool 39%, точный 1-1 · pinLink https://varim.net/predictions/everton-vs-liverpool-2026-11-29-1325416264/
 - Arsenal – Manchester City · Premier League · KO 2026-11-29 16:30 UTC · code ARS/MCI · colors #ef0107/#5fa8d8 · venue Emirates · модель 41/26/33, pick Arsenal 41%, точный 1-1 · pinLink https://varim.net/predictions/arsenal-vs-manchester-city-2026-11-29-1325413711/
+
+## Итоги на 2026-11-30
+- Beşiktaş – Galatasaray · Süper Lig · KO 2026-11-30 18:00 UTC · code BJK/GAL · colors #111111/#a90432 · kit home stripes #ffffff, away halves #fdb912 · venue Tüpraş Stadium · модель 26/23/52, pick Galatasaray 52%, точный 1-1 · pinLink https://varim.net/predictions/besiktas-vs-galatasaray-2026-11-30-1348389860/
+- Cagliari – AC Milan · Serie A · KO 2026-11-30 19:45 UTC · code CAG/MIL · colors #a6192e/#1a1a1a · kit home halves #002b5c, away stripes #d0102c · venue Unipol Domus · модель 12/21/68, pick Milan 68%, точный 0-1 · pinLink https://varim.net/predictions/cagliari-vs-ac-milan-2026-11-30-1319227792/
+
+## Big 5 выходных 28–29.11: 1/5 (Como ✓) + точный счёт Everton–Liverpool 1–1. Scorecard опубликован 30.11.
