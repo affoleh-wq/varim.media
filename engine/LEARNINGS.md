@@ -148,3 +148,10 @@
 - Cagliari – AC Milan · Serie A · KO 2026-11-30 19:45 UTC · code CAG/MIL · colors #a6192e/#1a1a1a · kit home halves #002b5c, away stripes #d0102c · venue Unipol Domus · модель 12/21/68, pick Milan 68%, точный 0-1 · pinLink https://varim.net/predictions/cagliari-vs-ac-milan-2026-11-30-1319227792/
 
 ## Big 5 выходных 28–29.11: 1/5 (Como ✓) + точный счёт Everton–Liverpool 1–1. Scorecard опубликован 30.11.
+
+## Итоги на 2026-12-01 / 02
+- Inter – Genoa · Coppa Italia · KO 2026-12-01 20:00 UTC · code INT/GEN · colors #0a3d91/#a6192e · kit away halves #002b5c · venue San Siro · модель 68/18/14, pick Inter 68%, точный 2-0 · pinLink https://varim.net/predictions/inter-vs-genoa-2026-12-01-1395542068/
+- Real Sociedad – Real Madrid · La Liga · KO 2026-12-02 18:00 UTC · code RSO/RMA · colors #0067b1/#f2f2f2 · kit home stripes #ffffff, away plain #febe10 · venue Anoeta · модель 12/15/74, pick Real Madrid 74%, точный 1-2 · pinLink https://varim.net/predictions/real-sociedad-vs-real-madrid-2026-12-02-1336548195/
+
+## 2026-12-01 — баннеры 30.11 выпущены вручную (задача баннеров упала: usage limit). Beşiktaş 1–1 Galatasaray (точный счёт 🎯), Cagliari 0–1 Milan (✓ + точный счёт 🎯).
+- С 01.12 баннер итога в ленту IG = Reel 8 с (result_reel.mp4: still story jpg, мягкий зум по центру, sound_verdict.wav) — по решению недельного отчёта. Фото — в Story, Threads, Pinterest.

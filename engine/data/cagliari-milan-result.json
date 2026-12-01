@@ -1,0 +1,39 @@
+{
+ "slug": "cagliari-milan-result",
+ "home": "Cagliari",
+ "away": "AC Milan",
+ "code": {
+  "home": "CAG",
+  "away": "MIL"
+ },
+ "colors": {
+  "home": "#a6192e",
+  "away": "#1a1a1a"
+ },
+ "kit": {
+  "home": {
+   "pat": "halves",
+   "c2": "#002b5c"
+  },
+  "away": {
+   "pat": "stripes",
+   "c2": "#d0102c"
+  }
+ },
+ "league": "Serie A",
+ "round": "Matchday 13",
+ "venue": "Unipol Domus",
+ "date": "30 Nov 2026",
+ "final": "0-1",
+ "probs": [
+  12,
+  21,
+  68
+ ],
+ "pick": "AC Milan",
+ "pickOk": true,
+ "score": "0-1",
+ "story": {
+  "short": "Rabiot's early goal wins it · exact score called"
+ }
+}

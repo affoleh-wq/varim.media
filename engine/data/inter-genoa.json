@@ -1,0 +1,47 @@
+{
+ "slug": "inter-genoa",
+ "template": "tpl_quiz.html",
+ "home": "Inter",
+ "away": "Genoa",
+ "code": {
+  "home": "INT",
+  "away": "GEN"
+ },
+ "colors": {
+  "home": "#0a3d91",
+  "away": "#a6192e"
+ },
+ "kit": {
+  "away": {
+   "pat": "halves",
+   "c2": "#002b5c"
+  }
+ },
+ "league": "Coppa Italia",
+ "when": "Tue 1 Dec · 20:00 UTC",
+ "url": "https://varim.net/predictions/inter-vs-genoa-2026-12-01-1395542068/",
+ "probs": [
+  68,
+  18,
+  14
+ ],
+ "over25": 63,
+ "btts": 55,
+ "clue": "Over 2.5 goals",
+ "score": "2-0",
+ "scorePct": "10.3",
+ "others": [
+  [
+   "2-1",
+   "9.7"
+  ],
+  [
+   "1-0",
+   "9.0"
+  ],
+  [
+   "1-1",
+   "8.5"
+  ]
+ ]
+}

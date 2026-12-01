@@ -1,0 +1,39 @@
+{
+ "slug": "besiktas-galatasaray-result",
+ "home": "Beşiktaş",
+ "away": "Galatasaray",
+ "code": {
+  "home": "BJK",
+  "away": "GAL"
+ },
+ "colors": {
+  "home": "#111111",
+  "away": "#a90432"
+ },
+ "kit": {
+  "home": {
+   "pat": "stripes",
+   "c2": "#ffffff"
+  },
+  "away": {
+   "pat": "halves",
+   "c2": "#fdb912"
+  }
+ },
+ "league": "Süper Lig",
+ "round": "Matchday 13",
+ "venue": "Tüpraş Stadium",
+ "date": "30 Nov 2026",
+ "final": "1-1",
+ "probs": [
+  26,
+  23,
+  52
+ ],
+ "pick": "Galatasaray",
+ "pickOk": false,
+ "score": "1-1",
+ "story": {
+  "short": "Istanbul derby ends level · exact score called"
+ }
+}
