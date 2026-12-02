@@ -1,0 +1,35 @@
+{
+ "slug": "liverpool-sunderland-result",
+ "home": "<span style=\"font-size:52px\">Liverpool</span>",
+ "away": "<span style=\"font-size:52px\">Sunderland</span>",
+ "code": {
+  "home": "LIV",
+  "away": "SUN"
+ },
+ "colors": {
+  "home": "#c8102e",
+  "away": "#eb172b"
+ },
+ "kit": {
+  "away": {
+   "pat": "stripes",
+   "c2": "#ffffff"
+  }
+ },
+ "league": "Premier League",
+ "round": "Matchday 13",
+ "venue": "Anfield",
+ "date": "2 Dec 2026",
+ "final": "2-1",
+ "probs": [
+  74,
+  19,
+  7
+ ],
+ "pick": "Liverpool",
+ "pickOk": true,
+ "score": "1-0",
+ "story": {
+  "short": "Barcola's 95th-minute winner settles it"
+ }
+}

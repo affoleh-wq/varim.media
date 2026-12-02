@@ -1,0 +1,35 @@
+{
+ "slug": "mancity-leeds-result",
+ "home": "Man City",
+ "away": "Leeds",
+ "code": {
+  "home": "MCI",
+  "away": "LEE"
+ },
+ "colors": {
+  "home": "#5fa8d8",
+  "away": "#f2f2f2"
+ },
+ "kit": {
+  "away": {
+   "pat": "plain",
+   "c2": "#1d428a"
+  }
+ },
+ "league": "Premier League",
+ "round": "Matchday 13",
+ "venue": "Etihad",
+ "date": "2 Dec 2026",
+ "final": "2-0",
+ "probs": [
+  41,
+  28,
+  31
+ ],
+ "pick": "Man City",
+ "pickOk": true,
+ "score": "1-1",
+ "story": {
+  "short": "Fernández and Haaland end City's winless run"
+ }
+}
