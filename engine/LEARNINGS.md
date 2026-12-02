@@ -160,3 +160,8 @@
 - Manchester City – Leeds · Premier League · KO 2026-12-02 19:30 UTC · code MCI/LEE · colors #5fa8d8/#f2f2f2 · kit away plain #1d428a · venue Etihad · модель 41/28/31, pick Man City 41%, точный 1-1 · pinLink https://varim.net/predictions/manchester-city-vs-leeds-2026-12-02-1325428178/
 - Liverpool – Sunderland · Premier League · KO 2026-12-02 19:30 UTC · code LIV/SUN · colors #c8102e/#eb172b · kit away stripes #ffffff · venue Anfield · модель 74/19/7, pick Liverpool 74%, точный 1-0 · pinLink https://varim.net/predictions/liverpool-vs-sunderland-2026-12-02-1325427327/
 - Баннеры итогов в ленту IG — Reel 8 с (result_reel.mp4), не фото. 1.12 задача баннеров поставила фото — исправить.
+
+## Новый стиль v3 (2.12)
+- Пользователь одобрил структурный стиль v3: сетка, сплит-обложка в цветах команд, шкалы формы, финал «Most likely score / YOUR SCORE?». Шаблон: engine/reel/reel.html, рендер: `python3 engine/reel/run.py data.json out` (4 сцены, 17.6 с, затем concat + sound.wav).
+- A/B-тест 2.12: Man City–Leeds (13:00) вышел в v3, Liverpool–Sunderland (17:00) в старом стиле. 3.12 сравнить просмотры и досмотры; если v3 не хуже — все ролики переводить на v3.
+- Обложка видео v3: videoCoverMilliseconds 3800 (конец сцены 1).
