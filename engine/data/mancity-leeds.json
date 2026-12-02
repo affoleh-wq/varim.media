@@ -1,0 +1,47 @@
+{
+ "slug": "mancity-leeds",
+ "template": "tpl_quiz.html",
+ "home": "Man City",
+ "away": "Leeds",
+ "code": {
+  "home": "MCI",
+  "away": "LEE"
+ },
+ "colors": {
+  "home": "#5fa8d8",
+  "away": "#f2f2f2"
+ },
+ "kit": {
+  "away": {
+   "pat": "plain",
+   "c2": "#1d428a"
+  }
+ },
+ "league": "Premier League",
+ "when": "Wed 2 Dec · 19:30 UTC",
+ "url": "https://varim.net/predictions/manchester-city-vs-leeds-2026-12-02-1325428178/",
+ "probs": [
+  41,
+  28,
+  31
+ ],
+ "over25": 42,
+ "btts": 48,
+ "clue": "Both teams score",
+ "score": "1-1",
+ "scorePct": "13.0",
+ "others": [
+  [
+   "1-0",
+   "12.0"
+  ],
+  [
+   "0-1",
+   "10.2"
+  ],
+  [
+   "0-0",
+   "9.3"
+  ]
+ ]
+}

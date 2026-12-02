@@ -1,0 +1,77 @@
+{
+ "slug": "liverpool-sunderland",
+ "template": "tpl_top3.html",
+ "home": "Liverpool",
+ "away": "Sunderland",
+ "code": {
+  "home": "LIV",
+  "away": "SUN"
+ },
+ "colors": {
+  "home": "#c8102e",
+  "away": "#eb172b"
+ },
+ "kit": {
+  "away": {
+   "pat": "stripes",
+   "c2": "#ffffff"
+  }
+ },
+ "league": "Premier League",
+ "when": "Wed 2 Dec · 19:30 UTC",
+ "kickoff": "before tonight's kick-off",
+ "url": "https://varim.net/predictions/liverpool-vs-sunderland-2026-12-02-1325427327/",
+ "hook": "11 goals in 4<br><span>for Liverpool</span>",
+ "hot": "home",
+ "stat3": "Sunderland: 0 goals<br>in their last 2",
+ "formHome": [
+  "D",
+  "W",
+  "W",
+  "W",
+  "L"
+ ],
+ "formAway": [
+  "L",
+  "D",
+  "W",
+  "L",
+  "W"
+ ],
+ "tagHome": "unbeaten in 4",
+ "tagAway": "2 wins in 5",
+ "stat2": "Liverpool conceded 2<br>in their last 4",
+ "cmp": [
+  [
+   "Scored",
+   13,
+   5
+  ],
+  [
+   "Conceded",
+   5,
+   7,
+   1
+  ]
+ ],
+ "cmpNote": "Last 5 games · all competitions",
+ "venueLabel": "Last away trips",
+ "venue": [
+  [
+   "Sunderland at Villa",
+   "0–0"
+  ],
+  [
+   "Sunderland at Coventry",
+   "3–1 loss"
+  ]
+ ],
+ "probs": [
+  74,
+  19,
+  7
+ ],
+ "pick": "Liverpool",
+ "score": "1-0",
+ "scorePct": "17.5"
+}

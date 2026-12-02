@@ -155,3 +155,8 @@
 
 ## 2026-12-01 — баннеры 30.11 выпущены вручную (задача баннеров упала: usage limit). Beşiktaş 1–1 Galatasaray (точный счёт 🎯), Cagliari 0–1 Milan (✓ + точный счёт 🎯).
 - С 01.12 баннер итога в ленту IG = Reel 8 с (result_reel.mp4: still story jpg, мягкий зум по центру, sound_verdict.wav) — по решению недельного отчёта. Фото — в Story, Threads, Pinterest.
+
+## Итоги на 2026-12-02 (дополнение)
+- Manchester City – Leeds · Premier League · KO 2026-12-02 19:30 UTC · code MCI/LEE · colors #5fa8d8/#f2f2f2 · kit away plain #1d428a · venue Etihad · модель 41/28/31, pick Man City 41%, точный 1-1 · pinLink https://varim.net/predictions/manchester-city-vs-leeds-2026-12-02-1325428178/
+- Liverpool – Sunderland · Premier League · KO 2026-12-02 19:30 UTC · code LIV/SUN · colors #c8102e/#eb172b · kit away stripes #ffffff · venue Anfield · модель 74/19/7, pick Liverpool 74%, точный 1-0 · pinLink https://varim.net/predictions/liverpool-vs-sunderland-2026-12-02-1325427327/
+- Баннеры итогов в ленту IG — Reel 8 с (result_reel.mp4), не фото. 1.12 задача баннеров поставила фото — исправить.
