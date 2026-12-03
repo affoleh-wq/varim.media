@@ -178,3 +178,9 @@
 - Ночные баннеры 2.12: Sociedad 0–4 Real ✓, Man City 2–0 Leeds ✓, Liverpool 2–1 Sunderland ✓ (3/3 победитель). Задача баннеров снова поставила в ленту IG фото; 3.12 в 10:30–11:00 добавлены Reel-версии вручную.
 - A/B v3 vs старый: IG 68 vs 21 просмотров, ср. время 2.4 vs 1.8 с, skip 82.5% vs 90.5%; TikTok 127 vs 66. v3 — основной стиль.
 - 3.12 varim.net: /engine/ajax/predictions.php → 503 recorded_source_unavailable (с утра). Видны Tottenham–Fulham и Juventus–Sassuolo. Проверка каждый час; с 15:00 — запасной вариант без процентов модели.
+
+## Итоги на 2026-12-03 (БЕЗ МОДЕЛИ — varim.net был недоступен)
+- Tottenham – Fulham · Premier League · KO 2026-12-03 20:00 UTC · code TOT/FUL · colors #f2f2f2/#f2f2f2 · kit home plain #132257, away plain #111111 · venue Tottenham Hotspur Stadium · модель: НЕТ (прогноз не публиковали) · pinLink https://varim.net/predictions/tottenham-vs-fulham-2026-12-03-1325429880/
+- Juventus – Sassuolo · Coppa Italia (1/8) · KO 2026-12-03 20:00 UTC · code JUV/SAS · colors #111111/#00a752 · kit away stripes #111111 · venue Allianz Stadium · модель: НЕТ · pinLink https://varim.net/predictions/juventus-vs-sassuolo-2026-12-03-1394052818/
+- Для этих матчей итог без строки «The model said…»: «FULL TIME: …» + главный факт + «What was your score? Check the comments 👇». pickOk/score не указывать.
+- Шаблон v3 умеет вариант без модели: noModel true, facts [[k,v]x3], cmp {cap,title,max,rows,chips}, kickoff (см. engine/reel/data/).
