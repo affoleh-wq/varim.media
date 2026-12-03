@@ -33,17 +33,17 @@ const cA=(w,k='')=>`<div style="width:${w}px">${crestFor('away',D.code.away,D.co
 const chips=(f,d)=>f.map((x,i)=>`<span class="chip ${x}" style="${a('pop',d+i*.07,.4)}">${x}</span>`).join('');
 const cnt=(f,x)=>f.filter(y=>y==x).length;
 const num=(to,d,dec=0,dur=.9)=>`<span class="num" data-to="${to}" data-d="${d}" data-dec="${dec}" data-t="${dur}">0</span>`;
-const away2=D.away2||'#1d428a';
+const away2=D.away2||'#1d428a',barH=D.barH||D.colors.home,barA=D.barA||'#e9ecef';
 const topB=`<div class="ab" style="left:64px;right:64px;top:140px;display:flex;justify-content:space-between;align-items:center;z-index:5;${a('fade',0,.4)}"><img src="${LOGO}" style="height:44px"><span class="cap" style="font-size:16px">${D.league} · ${D.when}</span></div>`;
 const foot=`<div class="ab" style="left:64px;right:64px;top:1500px;display:flex;justify-content:space-between;${a('fade',.3,.4)}" class="cap"><span class="cap" style="font-size:15px">Model estimate · 18+</span><span class="cap" style="font-size:15px">varim.net</span></div>`;
-const stripe=`<div class="ab" style="left:0;top:0;width:100%;height:12px;display:flex"><div style="flex:1;background:${D.colors.home};${a('inL',0,.5)}"></div><div style="flex:1;background:${away2};${a('inR',0,.5)}"></div></div>`;
+const stripe=`<div class="ab" style="left:0;top:0;width:100%;height:12px;display:flex"><div style="flex:1;background:${D.homeBg||D.colors.home};${a('inL',0,.5)}"></div><div style="flex:1;background:${away2};${a('inR',0,.5)}"></div></div>`;
 let h='';
 if(S==1){
- h=`<div class="ab" style="left:0;top:240px;width:540px;height:940px;overflow:hidden"><div class="ab" style="inset:0;background:${D.colors.home};${a('inT',0,.55)}"></div></div>
+ h=`<div class="ab" style="left:0;top:240px;width:540px;height:940px;overflow:hidden"><div class="ab" style="inset:0;background:${D.homeBg||D.colors.home};${a('inT',0,.55)}"></div></div>
  <div class="ab" style="left:540px;top:240px;width:540px;height:940px;overflow:hidden"><div class="ab" style="inset:0;background:${away2};${a('inB',0,.55)}"></div></div>
  ${topB}
- <div class="ab" style="left:0;width:540px;top:300px;display:flex;flex-direction:column;align-items:center;gap:24px"><div style="${a('pop',.25,.6)}">${cH(210)}</div><div class="bs" style="font-size:64px;color:#06121f;${a('up',.4)}">${D.home}</div></div>
- <div class="ab" style="left:540px;width:540px;top:300px;display:flex;flex-direction:column;align-items:center;gap:24px"><div style="${a('pop',.35,.6)}">${cA(210)}</div><div class="bs" style="font-size:64px;${a('up',.5)}">${D.away}</div></div>
+ <div class="ab" style="left:0;width:540px;top:300px;display:flex;flex-direction:column;align-items:center;gap:24px"><div style="${a('pop',.25,.6)}">${cH(210)}</div><div class="bs" style="font-size:64px;color:${D.homeInk||'#06121f'};${a('up',.4)}">${D.home}</div></div>
+ <div class="ab" style="left:540px;width:540px;top:300px;display:flex;flex-direction:column;align-items:center;gap:24px"><div style="${a('pop',.35,.6)}">${cA(210)}</div><div class="bs" style="font-size:64px;color:${D.awayInk||'#fafafa'};${a('up',.5)}">${D.away}</div></div>
  <div class="ab bs" style="left:480px;top:460px;width:120px;height:120px;border-radius:50%;background:#080808;display:flex;align-items:center;justify-content:center;${a('pop',.5,.5)}"><span style="font-size:52px">VS</span></div>
  <div class="ab" style="left:64px;right:64px;top:720px;background:#080808;padding:44px 48px 50px;border-radius:4px;overflow:hidden;${a('wipeU',.55,.5)}">
   <div class="cap" style="color:#e60023;${a('fade',.8,.3)}">● Before kick-off</div>
@@ -53,7 +53,7 @@ if(S==1){
  </div>
  <div class="ab" style="left:64px;right:64px;top:1260px;display:grid;grid-template-columns:1fr 1fr 1fr">
   <div class="ab" style="left:0;right:0;top:0;height:2px;background:#fafafa;transform-origin:left;${a('grow',1.1,.6)}"></div>
-  ${[[D.home,D.probs[0]],['Draw',D.probs[1]],[D.away,D.probs[2]]].map(([k,v],i)=>`<div style="padding-top:22px;${i?'border-left:1px solid #2a2a2f;padding-left:28px':''};${a('up',1.25+i*.12)}"><div class="cap" style="font-size:15px">${k}</div><div class="bs" style="font-size:100px;margin-top:10px">${num(v,1.3+i*.12)}<span style="font-size:52px">%</span></div></div>`).join('')}
+  ${D.facts?D.facts.map(([k,v],i)=>`<div style="padding-top:22px;${i?'border-left:1px solid #2a2a2f;padding-left:28px':''};${a('up',1.25+i*.12)}"><div class="cap" style="font-size:15px">${k}</div><div class="bs" style="font-size:${D.factSize||80}px;margin-top:10px">${v}</div></div>`).join(''):[[D.home,D.probs[0]],['Draw',D.probs[1]],[D.away,D.probs[2]]].map(([k,v],i)=>`<div style="padding-top:22px;${i?'border-left:1px solid #2a2a2f;padding-left:28px':''};${a('up',1.25+i*.12)}"><div class="cap" style="font-size:15px">${k}</div><div class="bs" style="font-size:100px;margin-top:10px">${num(v,1.3+i*.12)}<span style="font-size:52px">%</span></div></div>`).join('')}
  </div>${foot}`;}
 if(S==2){
  const it=(i,k,v,c,ex,d)=>`<div style="position:relative;display:grid;grid-template-columns:200px 1fr;padding:30px 0 40px">
@@ -62,34 +62,34 @@ if(S==2){
  h=`${stripe}${topB}<div class="ab" style="left:64px;right:64px;top:270px">
   <div class="bs" style="font-size:190px;${a('up',.1)}">3 stats<span style="color:#e60023">.</span></div>
   <div class="cap" style="margin-top:20px;${a('fade',.3,.4)}">${D.home} vs ${D.away} · read before kick-off</div>
-  <div style="margin-top:60px">${it('01',D.s1k,D.s1,D.colors.home,chips(D.formH,.9),.4)}${it('02',D.s2k,D.s2,'#4f7fd6',chips(D.formA,1.9),1.4)}${it('03',D.s3k,D.s3,'#e60023','',2.4)}</div>
+  <div style="margin-top:60px">${it('01',D.s1k,D.s1,barH,chips(D.formH,.9),.4)}${it('02',D.s2k,D.s2,D.barA2||'#4f7fd6',chips(D.formA,1.9),1.4)}${it('03',D.s3k,D.s3,'#e60023','',2.4)}</div>
  </div>${foot}`;}
 if(S==3){
- const rows=[['Wins','W'],['Draws','D'],['Losses','L']];
- const cmp=rows.map(([k,x],i)=>{const A=cnt(D.formH,x),B=cnt(D.formA,x),d=.7+i*.25;return `<div style="display:grid;grid-template-columns:110px 1fr 200px 1fr 110px;align-items:center;padding:26px 0;border-top:1px solid #24242a">
-  <div class="bs" style="font-size:76px">${num(A,d,0,.6)}</div><div style="height:18px;background:#1c1c21;border-radius:9px;display:flex;justify-content:flex-end"><div style="width:${A/5*100}%;background:${D.colors.home};border-radius:9px;transform-origin:right;${a('grow',d,.7)}"></div></div>
+ const C=D.cmp||{cap:'Last 5 matches',title:'Who arrives<br>in form?',max:5,rows:[['Wins','W'],['Draws','D'],['Losses','L']].map(([k,x])=>[k,cnt(D.formH,x),cnt(D.formA,x)]),chips:true};const rows=C.rows;
+ const cmp=rows.map(([k,A,B],i)=>{const d=.7+i*.25;return `<div style="display:grid;grid-template-columns:110px 1fr 200px 1fr 110px;align-items:center;padding:26px 0;border-top:1px solid #24242a">
+  <div class="bs" style="font-size:76px">${num(A,d,0,.6)}</div><div style="height:18px;background:#1c1c21;border-radius:9px;display:flex;justify-content:flex-end"><div style="width:${A/C.max*100}%;background:${barH};border-radius:9px;transform-origin:right;${a('grow',d,.7)}"></div></div>
   <div class="cap" style="text-align:center;font-size:18px;color:#fafafa">${k}</div>
-  <div style="height:18px;background:#1c1c21;border-radius:9px"><div style="width:${B/5*100}%;height:100%;background:#e9ecef;border-radius:9px;transform-origin:left;${a('grow',d,.7)}"></div></div><div class="bs" style="font-size:76px;text-align:right">${num(B,d,0,.6)}</div></div>`}).join('');
+  <div style="height:18px;background:#1c1c21;border-radius:9px"><div style="width:${B/C.max*100}%;height:100%;background:${barA};border-radius:9px;transform-origin:left;${a('grow',d,.7)}"></div></div><div class="bs" style="font-size:76px;text-align:right">${num(B,d,0,.6)}</div></div>`}).join('');
  h=`${stripe}${topB}<div class="ab" style="left:56px;right:56px;top:290px">
-  <div class="cap" style="color:#e60023;${a('fade',0,.3)}">● Last 5 matches</div>
-  <div class="bs" style="font-size:150px;margin-top:22px;${a('up',.05)}">Who arrives<br>in form?</div>
+  <div class="cap" style="color:#e60023;${a('fade',0,.3)}">● ${C.cap}</div>
+  <div class="bs" style="font-size:150px;margin-top:22px;${a('up',.05)}">${C.title}</div>
   <div class="panel" style="margin-top:56px;padding:34px 40px 10px;${a('up',.35)}">
    <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:26px"><div style="display:flex;align-items:center;gap:16px">${cH(64,'s')}<span class="bs" style="font-size:46px">${D.home}</span></div><div style="display:flex;align-items:center;gap:16px"><span class="bs" style="font-size:46px">${D.away}</span>${cA(64,'s')}</div></div>
    ${cmp}
-   <div style="display:flex;justify-content:space-between;padding:26px 0;border-top:1px solid #24242a"><div>${chips(D.formH,1.6)}</div><div>${chips(D.formA,1.9)}</div></div>
+   ${C.chips?`<div style="display:flex;justify-content:space-between;padding:26px 0;border-top:1px solid #24242a"><div>${chips(D.formH,1.6)}</div><div>${chips(D.formA,1.9)}</div></div>`:'<div style="height:16px"></div>'}
   </div>
   <div class="panel" style="margin-top:22px;padding:30px 36px;display:flex;align-items:center;gap:26px;${a('up',2.4)}"><span class="bs" style="font-size:64px;color:#e60023">!</span><div style="font-size:32px;font-weight:600">${D.line}</div></div>
  </div>${foot}`;}
 if(S==4){
  h=`${stripe}${topB}<div class="ab" style="left:64px;right:64px;top:280px">
-  <div class="cap" style="color:#e60023;${a('fade',0,.3)}">● 10,000 simulations</div>
-  <div class="bs" style="font-size:150px;margin-top:22px;${a('up',.05)}">Most likely<br>score</div>
+  <div class="cap" style="color:#e60023;${a('fade',0,.3)}">● ${D.noModel?'Your call':'10,000 simulations'}</div>
+  <div class="bs" style="font-size:150px;margin-top:22px;${a('up',.05)}">${D.noModel?'Call the<br>score':'Most likely<br>score'}</div>
   <div style="position:relative;margin-top:60px;border-top:2px solid #fafafa;border-bottom:2px solid #fafafa;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:40px 0;${a('wipe',.3,.6)}">
    <div style="display:flex;justify-content:center;${a('pop',.6,.5)}">${cH(150,'f')}</div>
-   <div class="bs" style="font-size:300px;${a('pop',.75,.6)}">${D.score}</div>
+   <div class="bs" style="font-size:300px;${a('pop',.75,.6)}">${D.noModel?'?–?':D.score}</div>
    <div style="display:flex;justify-content:center;${a('pop',.7,.5)}">${cA(150,'f')}</div>
   </div>
-  <div style="display:flex;justify-content:space-between;margin-top:22px;${a('fade',1.1,.4)}" class="cap"><span>Happens in</span><span style="color:#fafafa">${num(+D.scorePct,1.1,1,.8)}% of sims</span></div>
+  <div style="display:flex;justify-content:space-between;margin-top:22px;${a('fade',1.1,.4)}" class="cap">${D.noModel?`<span>Kick-off</span><span style="color:#fafafa">${D.kickoff}</span>`:`<span>Happens in</span><span style="color:#fafafa">${num(+D.scorePct,1.1,1,.8)}% of sims</span>`}</div>
   <div style="margin-top:110px;background:#e60023;padding:40px 48px;border-radius:4px;position:relative;overflow:hidden;${a('wipeU',1.6,.5)}">
    <div class="bs" style="font-size:130px;${a('up',1.8)}">Your score?</div>
    <div style="font-size:34px;font-weight:700;margin-top:14px;${a('fade',2.0,.4)}">Drop it in the comments before kick-off</div>
