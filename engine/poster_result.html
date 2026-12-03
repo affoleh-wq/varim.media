@@ -95,7 +95,7 @@ const shield=(col,code,id)=>`<svg class="shield" viewBox="0 0 200 236"><defs><li
 <text x="100" y="152" text-anchor="middle" font-family="BS" font-size="74" fill="${ink(col)}" letter-spacing="2">${code}</text></svg>`;
 const ck=`<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>`;
 const xk=`<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>`;
-const pv=Math.max(...D.probs), segs=[[D.probs[0],D.colors.home],[D.probs[1],'#8b8f9a'],[D.probs[2],D.colors.away]];
+const pv=D.noModel?0:Math.max(...D.probs), segs=D.noModel?[]:[[D.probs[0],D.colors.home],[D.probs[1],'#8b8f9a'],[D.probs[2],D.colors.away]];
 const tag=(a,b)=>a>b?'<span class="res w">WIN</span>':a<b?'<span class="res">LOSS</span>':'<span class="res">DRAW</span>';
 c.innerHTML=`<div class="top"><img src="${LOGO}"><div class="sep"></div><div class="t1">${D.league}<small>${D.round||'Matchday'}</small></div><div class="pg"><i></i>FULL TIME</div></div>
 <div class="hero"><div class="kick"><i></i>Final score<i></i></div><div class="ft">Full time</div></div>
@@ -105,11 +105,12 @@ c.innerHTML=`<div class="top"><img src="${LOGO}"><div class="sep"></div><div cla
  <div class="team ${ag<hg?'lose':''}">${crestFor('away',D.code.away,D.colors.away,'a')}<div class="nm">${D.away}</div>${tag(ag,hg)}</div></div>
 <div class="line">${D.story.short}</div>
 <div class="facts"><div><small>Venue</small><b>${D.venue}</b></div><div><small>Date</small><b>${D.date}</b></div><div><small>Stage</small><b>${D.round||D.league}</b></div></div>
-<div class="model"><div><div class="h"><img src="${LOGO}">Model check</div>
+${D.noModel?`<div class="model"><div><div class="h"><img src="${LOGO}">Score quiz</div>
+ <div class="p"><b>What was your score?</b><span>Tell us in the comments</span></div></div></div>`:`<div class="model"><div><div class="h"><img src="${LOGO}">Model check</div>
  <div class="p"><b>${D.pick} ${pv}%</b><span>Exact score ${D.score.replace('-','–')}</span></div>
  <div class="bar">${segs.map(([v,col])=>`<i style="width:${v}%;background:${col}"></i>`).join('')}</div>
  <div class="legend"><span>${D.code.home} ${D.probs[0]}%</span><span>DRAW ${D.probs[1]}%</span><span>${D.code.away} ${D.probs[2]}%</span></div></div>
- <div class="verdict ${D.pickOk?'':'no'}">${D.pickOk?ck:xk}<b>${D.pickOk?'CALLED IT':'MISSED'}</b></div></div>
+ <div class="verdict ${D.pickOk?'':'no'}">${D.pickOk?ck:xk}<b>${D.pickOk?'CALLED IT':'MISSED'}</b></div></div>`}
 <div class="foot"><span>varim.net</span><span>18+ · Bet responsibly</span></div>`;
 document.fonts.ready.then(()=>{const e=document.querySelector('.ft');let f=parseFloat(getComputedStyle(e).fontSize);while(e.scrollWidth>e.clientWidth&&f>80){f-=4;e.style.fontSize=f+'px'}});
 </script></body></html>
