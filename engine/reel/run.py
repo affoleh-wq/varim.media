@@ -2,6 +2,7 @@ import base64,json,math,subprocess,sys,os
 from playwright.sync_api import sync_playwright
 E='/home/claude/varim.media/engine'
 t=open(''+os.path.dirname(os.path.abspath(__file__))+'/reel.html').read().replace('/*CREST_JS*/',open(E+'/crest.js').read()).replace('__FONT__','data:font/ttf;base64,'+base64.b64encode(open(E+'/fonts/BigShoulders-Bold.ttf','rb').read()).decode()).replace('__LOGO__','data:image/png;base64,'+base64.b64encode(open(E+'/logo.png','rb').read()).decode())
+os.makedirs('/tmp/reel',exist_ok=True)
 D=json.load(open(sys.argv[1]));out=sys.argv[2];FPS=30
 durs={1:4.2,2:4.6,3:4.4,4:4.4}
 only=[int(x) for x in sys.argv[3].split(',')] if len(sys.argv)>3 else None
