@@ -184,3 +184,7 @@
 - Juventus – Sassuolo · Coppa Italia (1/8) · KO 2026-12-03 20:00 UTC · code JUV/SAS · colors #111111/#00a752 · kit away stripes #111111 · venue Allianz Stadium · модель: НЕТ · pinLink https://varim.net/predictions/juventus-vs-sassuolo-2026-12-03-1394052818/
 - Для этих матчей итог без строки «The model said…»: «FULL TIME: …» + главный факт + «What was your score? Check the comments 👇». pickOk/score не указывать.
 - Шаблон v3 умеет вариант без модели: noModel true, facts [[k,v]x3], cmp {cap,title,max,rows,chips}, kickoff (см. engine/reel/data/).
+
+## Итоги на 2026-12-04 (БЕЗ МОДЕЛИ — varim.net недоступен, встроенный браузер отключён)
+- Bayern – Paderborn · Bundesliga (12 тур) · KO 2026-12-04 19:30 UTC · code FCB/SCP · colors #dc052d/#0a4ea2 · venue Allianz Arena · модель: НЕТ · pinLink https://varim.net/predictions/
+- Итог без строки «The model said…» (как 3.12).

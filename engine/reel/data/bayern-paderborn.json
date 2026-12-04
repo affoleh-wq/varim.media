@@ -1,0 +1,8 @@
+{"home":"Bayern","away":"Paderborn","code":{"home":"FCB","away":"SCP"},"colors":{"home":"#dc052d","away":"#0a4ea2"},"kit":{"away":{"pat":"plain","c2":"#111111"}},
+"homeBg":"#dc052d","homeInk":"#fafafa","away2":"#0a4ea2","awayInk":"#fafafa","barH":"#ff3b55","barA":"#5b9bff","barA2":"#5b9bff",
+"league":"Bundesliga","when":"Fri 4 Dec · 19:30 UTC","hook1":"5 wins in 5","hook2":"for Bayern",
+"line":"Bayern have won all 5 meetings with Paderborn.",
+"facts":[["Matchday","12"],["Last meeting","3–2"],["Kick-off","19:30 UK"]],"factSize":64,
+"s1k":"Head to head · all comps","s1":"5 from 5","formH":[],"s2k":"Last meeting · Feb 2020","s2":"Bayern 3–2","formA":[],"s3k":"Paderborn 0–6 Bayern · 2015","s3":"biggest win",
+"cmp":{"cap":"Head to head · 5 games","title":"Any chance<br>for Paderborn?","max":5,"rows":[["Wins",5,0],["Draws",0,0],["Losses",0,5]],"chips":false},
+"noModel":true,"kickoff":"Tonight · 19:30 UK"}
