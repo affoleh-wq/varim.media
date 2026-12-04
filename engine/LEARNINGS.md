@@ -188,3 +188,4 @@
 ## Итоги на 2026-12-04 (БЕЗ МОДЕЛИ — varim.net недоступен, встроенный браузер отключён)
 - Bayern – Paderborn · Bundesliga (12 тур) · KO 2026-12-04 19:30 UTC · code FCB/SCP · colors #dc052d/#0a4ea2 · venue Allianz Arena · модель: НЕТ · pinLink https://varim.net/predictions/
 - Итог без строки «The model said…» (как 3.12).
+- 4.12 вышла карусель v3 «7 games. Call them all» (engine/reel/carousel/): Bayern–Paderborn, Chelsea–Liverpool, Leverkusen–Gladbach, Brentford–Man City, Schalke–Dortmund, Tottenham–Arsenal, Athletic–Real Madrid. В подписи обещано «we check them Monday» → в понедельник scorecard по этим 7 матчам (итоговые счета из 2 источников).
