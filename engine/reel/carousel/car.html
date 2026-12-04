@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:BS;src:url(__FONT__)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;font-family:Inter,sans-serif;color:#fafafa;background:#080808;font-feature-settings:'tnum'}
+.bs{font-family:BS;text-transform:uppercase;line-height:.86}
+.cap{font-weight:700;font-size:18px;letter-spacing:4px;text-transform:uppercase;color:#bdbdc4}
+.ab{position:absolute}
+.row{display:grid;grid-template-columns:96px 1fr 150px 1fr 96px;align-items:center;gap:0;padding:30px 0;border-top:1px solid #2a2a2f}
+.nm{font-family:BS;text-transform:uppercase;font-size:46px;line-height:.95}
+</style></head><body><div id="r"></div>
+<script>
+/*CREST_JS*/
+const D=__DATA__,LOGO='__LOGO__',S=D.slide;
+const cr=(m,side,w,k)=>`<div style="width:${w}px">${crestFor(side,m.code[side],m.colors[side],side[0]+k+w)}</div>`;
+const topB=`<div class="ab" style="left:64px;right:64px;top:64px;display:flex;justify-content:space-between;align-items:center"><img src="${LOGO}" style="height:42px"><span class="cap" style="font-size:16px">${D.range} · ${S}/${D.total}</span></div>`;
+const foot=`<div class="ab" style="left:64px;right:64px;bottom:56px;display:flex;justify-content:space-between;border-top:1px solid #2a2a2f;padding-top:18px"><span class="cap" style="font-size:14px">Kick-off times: UK · 18+</span><span class="cap" style="font-size:14px">varim.net</span></div>`;
+const stripe=c=>`<div class="ab" style="left:0;top:0;width:100%;height:12px;display:flex">${c.map(x=>`<div style="flex:1;background:${x}"></div>`).join('')}</div>`;
+let h='';
+const page=D.pages[S-1];
+if(page.type=='cover'){
+ const all=D.pages.filter(p=>p.type=='day').flatMap(p=>p.matches);
+ h=stripe(all.slice(0,6).map(m=>m.colors.home))+topB+`<div class="ab" style="left:64px;right:64px;top:200px">
+  <div class="cap" style="color:#e60023">● ${D.kicker}</div>
+  <div class="bs" style="font-size:210px;margin-top:24px">${D.title1}</div>
+  <div class="bs" style="font-size:150px;color:#e60023;margin-top:10px">${D.title2}</div>
+  <div style="font-size:38px;font-weight:600;margin-top:40px;color:#bdbdc4;max-width:900px">${D.sub}</div>
+  <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin-top:70px">${all.map((m,i)=>`<div style="display:flex;flex-direction:column;align-items:center;gap:8px">${cr(m,'home',90,'c'+i)}<span class="cap" style="font-size:13px;letter-spacing:2px">${m.code.home}</span></div>`).join('')}</div>
+ </div>`+foot;}
+if(page.type=='day'){
+ h=stripe(page.matches.map(m=>m.colors.home))+topB+`<div class="ab" style="left:64px;right:64px;top:180px">
+  <div class="cap" style="color:#e60023">● ${page.kicker}</div>
+  <div class="bs" style="font-size:170px;margin-top:20px">${page.day}<span style="color:#e60023">.</span></div>
+  <div style="margin-top:50px">${page.matches.map((m,i)=>`<div style="padding:8px 0 0">
+    <div style="display:flex;justify-content:space-between;margin-bottom:2px"><span class="cap" style="font-size:15px">${m.league}</span><span class="cap" style="font-size:15px;color:#fafafa">${m.ko||''}</span></div>
+    <div class="row">${cr(m,'home',84,'r'+i)}<div class="nm" style="padding-left:20px">${m.home}</div><div class="bs" style="font-size:64px;text-align:center;color:#e60023">?–?</div><div class="nm" style="text-align:right;padding-right:20px">${m.away}</div>${cr(m,'away',84,'r'+i)}</div>
+    ${m.note?`<div style="font-size:26px;font-weight:600;color:#bdbdc4;margin:-8px 0 26px">${m.note}</div>`:'<div style="height:18px"></div>'}
+  </div>`).join('')}</div></div>`+foot;}
+if(page.type=='cta'){
+ h=stripe(['#e60023'])+topB+`<div class="ab" style="left:64px;right:64px;top:240px">
+  <div class="cap" style="color:#e60023">● Your call</div>
+  <div class="bs" style="font-size:190px;margin-top:24px">${page.t1}</div>
+  <div style="margin-top:80px;background:#e60023;padding:50px 56px;border-radius:4px">
+   <div class="bs" style="font-size:120px">${page.t2}</div>
+   <div style="font-size:36px;font-weight:700;margin-top:18px">${page.t3}</div></div>
+ </div>`+foot;}
+r.innerHTML=h;
+</script></body></html>
