@@ -193,3 +193,5 @@
 ## Итоги на 2026-12-05 (БЕЗ МОДЕЛИ — varim.net 503, встроенный браузер отключён)
 - Chelsea – Liverpool · Premier League (14 тур) · KO 2026-12-05 12:30 UTC · code CHE/LIV · colors #034694/#c8102e · venue Stamford Bridge · модель: НЕТ · pinLink https://varim.net/predictions/
 - Brentford–Man City, Napoli–Lecce, Frosinone–Inter НЕ взяли: время/дата расходятся по источникам (15:00 vs 20:00, 5 vs 6 дек.) — не публикуем то, что не сходится в 2 источниках. reel/run.py: поле "skip":[3] выкидывает сцену 3.
+
+- 5.12 итог Chelsea 3–0 Liverpool (Caicedo 17', Emegha 82', Estêvão ~87'; Barcola красная 60') — Sky Sports + Okay News. Reel/Story/Threads/Pinterest поставлены на 20:24–20:32 Chisinau.
