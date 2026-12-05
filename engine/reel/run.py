@@ -5,6 +5,7 @@ t=open(''+os.path.dirname(os.path.abspath(__file__))+'/reel.html').read().replac
 os.makedirs('/tmp/reel',exist_ok=True)
 D=json.load(open(sys.argv[1]));out=sys.argv[2];FPS=30
 durs={1:4.2,2:4.6,3:4.4,4:4.4}
+for k in D.get('skip',[]): durs.pop(k,None)
 only=[int(x) for x in sys.argv[3].split(',')] if len(sys.argv)>3 else None
 with sync_playwright() as p:
     br=p.chromium.launch(executable_path='/usr/bin/google-chrome')

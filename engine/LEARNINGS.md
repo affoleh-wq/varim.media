@@ -189,3 +189,7 @@
 - Bayern – Paderborn · Bundesliga (12 тур) · KO 2026-12-04 19:30 UTC · code FCB/SCP · colors #dc052d/#0a4ea2 · venue Allianz Arena · модель: НЕТ · pinLink https://varim.net/predictions/
 - Итог без строки «The model said…» (как 3.12).
 - 4.12 вышла карусель v3 «7 games. Call them all» (engine/reel/carousel/): Bayern–Paderborn, Chelsea–Liverpool, Leverkusen–Gladbach, Brentford–Man City, Schalke–Dortmund, Tottenham–Arsenal, Athletic–Real Madrid. В подписи обещано «we check them Monday» → в понедельник scorecard по этим 7 матчам (итоговые счета из 2 источников).
+
+## Итоги на 2026-12-05 (БЕЗ МОДЕЛИ — varim.net 503, встроенный браузер отключён)
+- Chelsea – Liverpool · Premier League (14 тур) · KO 2026-12-05 12:30 UTC · code CHE/LIV · colors #034694/#c8102e · venue Stamford Bridge · модель: НЕТ · pinLink https://varim.net/predictions/
+- Brentford–Man City, Napoli–Lecce, Frosinone–Inter НЕ взяли: время/дата расходятся по источникам (15:00 vs 20:00, 5 vs 6 дек.) — не публикуем то, что не сходится в 2 источниках. reel/run.py: поле "skip":[3] выкидывает сцену 3.
