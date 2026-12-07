@@ -195,3 +195,11 @@
 - Brentford–Man City, Napoli–Lecce, Frosinone–Inter НЕ взяли: время/дата расходятся по источникам (15:00 vs 20:00, 5 vs 6 дек.) — не публикуем то, что не сходится в 2 источниках. reel/run.py: поле "skip":[3] выкидывает сцену 3.
 
 - 5.12 итог Chelsea 3–0 Liverpool (Caicedo 17', Emegha 82', Estêvão ~87'; Barcola красная 60') — Sky Sports + Okay News. Reel/Story/Threads/Pinterest поставлены на 20:24–20:32 Chisinau.
+
+## Итоги на 2026-12-07 (БЕЗ МОДЕЛИ — varim.net недоступен: встроенного браузера нет, WebFetch заблокирован)
+- Venezia – Sassuolo · Serie A (14 тур) · KO 2026-12-07 17:30 UTC · code VEN/SAS · colors #111111/#00a752 · kit home band #f47920, away stripes #111111 · venue Stadio Pier Luigi Penzo · модель: НЕТ · pinLink https://varim.net/predictions/
+- Fiorentina – Cagliari · Serie A (14 тур) · KO 2026-12-07 19:45 UTC · code FIO/CAG · colors #5b2a86/#a6192e · kit away halves #002b5c · venue Artemio Franchi · модель: НЕТ · pinLink https://varim.net/predictions/
+- Sevilla – Málaga · La Liga (15 тур) · KO 2026-12-07 20:00 UTC · code SEV/MAL · colors #f2f2f2/#5aa7de · kit home plain #d71920, away stripes #ffffff · venue Ramón Sánchez-Pizjuán · модель: НЕТ · pinLink https://varim.net/predictions/
+- Hibernian – Rangers · Scottish Premiership (17 тур) · KO 2026-12-07 20:00 UTC · code HIB/RAN · colors #006a3d/#1b458f · kit home plain #ffffff · venue Easter Road · модель: НЕТ · pinLink https://varim.net/predictions/
+- Итог без строки «The model said…» (как 3–5.12). Рилсы v3 noModel (engine/reel/data/*.json), Sevilla — skip [3].
+- 7.12 scorecard выходных (carousel v3, engine/reel/carousel/scorecard-dec7.json; car.html умеет m.score и D.foot): Bayern 1–0 Paderborn, Chelsea 3–0 Liverpool, Leverkusen 3–1 Gladbach, Brentford 1–1 Man City, Schalke 0–1 Dortmund, Tottenham 1–1 Arsenal, Athletic 1–1 Real Madrid (каждый счёт — 2 источника). IG+Threads 16:25/16:40, TikTok-слайдшоу 18:30.
