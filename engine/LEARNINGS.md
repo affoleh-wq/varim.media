@@ -204,3 +204,16 @@
 - Итог без строки «The model said…» (как 3–5.12). Рилсы v3 noModel (engine/reel/data/*.json), Sevilla — skip [3].
 - 7.12 scorecard выходных (carousel v3, engine/reel/carousel/scorecard-dec7.json; car.html умеет m.score и D.foot): Bayern 1–0 Paderborn, Chelsea 3–0 Liverpool, Leverkusen 3–1 Gladbach, Brentford 1–1 Man City, Schalke 0–1 Dortmund, Tottenham 1–1 Arsenal, Athletic 1–1 Real Madrid (каждый счёт — 2 источника). IG+Threads 16:25/16:40, TikTok-слайдшоу 18:30.
 - 7.12 итоги (баннеры 8.12 ~00:30 Chisinau): Venezia 2–1 Sassuolo (Adorante 48', 73'; ESPN + Wisevoter), Fiorentina 3–1 Cagliari (Pellegrino x2, Oulai 90+2; Football Italia + wire.report/Library; SSBCrack ошибочно 2–1), Sevilla 6–1 Málaga (wire.report + The Library), Hibernian 1–2 Rangers (Rangers Review FT + VAVEL; авторов не указывали — 2-го источника не было).
+
+## Итоги на 2026-12-08 (БЕЗ МОДЕЛИ — varim.net недоступен: нет встроенного/облачного браузера, WebFetch заблокирован, curl закрыт)
+- Viking – Feyenoord · Champions League (MD6) · KO 2026-12-08 17:45 UTC · code VIK/FEY · colors #002f6c/#e30613 · venue Viking Stadion · модель: НЕТ · pinLink https://varim.net/predictions/
+- AEK Athens – Galatasaray · Champions League (MD6) · KO 2026-12-08 20:00 UTC · code AEK/GAL · colors #ffd200/#a90432 · kit away halves #fdb912 · venue Athens (Allwyn Arena) · модель: НЕТ · pinLink https://varim.net/predictions/
+- Napoli – Club Brugge · Champions League (MD6) · KO 2026-12-08 20:00 UTC · code NAP/BRU · colors #12a0d7/#0072bc · venue Stadio Maradona · модель: НЕТ · pinLink https://varim.net/predictions/
+- Roma – Sporting CP · Champions League (MD6) · KO 2026-12-08 20:00 UTC · code ROM/SCP · colors #8e1f2f/#00804a · venue Stadio Olimpico · модель: НЕТ · pinLink https://varim.net/predictions/
+- Bayern – Slavia Prague · Champions League (MD6) · KO 2026-12-08 20:00 UTC · code BAY/SLA · colors #dc052d/#f2f2f2 · kit away halves #d0021b · venue Allianz Arena · модель: НЕТ · pinLink https://varim.net/predictions/
+- Man United – RB Leipzig · Champions League (MD6) · KO 2026-12-08 20:00 UTC · code MUN/RBL · colors #da291c/#f2f2f2 · kit away plain #dd0741 · venue Old Trafford · модель: НЕТ · pinLink https://varim.net/predictions/
+- Aston Villa – PSG · Champions League (MD6) · KO 2026-12-08 20:00 UTC · code AVL/PSG · colors #670e36/#004170 · venue Villa Park · модель: НЕТ · pinLink https://varim.net/predictions/
+- Barcelona – Man City · Champions League (MD6) · KO 2026-12-08 20:00 UTC · code BAR/MCI · colors #004d98/#6cabdd · venue Spotify Camp Nou · модель: НЕТ · pinLink https://varim.net/predictions/
+- Villarreal – Sabah · Champions League (MD6) · KO 2026-12-08 17:45 UTC · code VIL/SAB · colors #ffe667/#3a3f4b · venue Estadio de la Cerámica · только в карусели «9 games. Call them all» (engine/reel/carousel/ucl-dec8.json, D.foot=CET) · модель: НЕТ
+- Итог без строки «The model said…» (как 3–7.12). В карусели обещано «we check them tomorrow» → 9.12 scorecard по всем 9 матчам (счёт — 2 источника).
+- Факты 8.12 (таблица после MD5, результаты MD1–5) — UEFA + NBC Sports, таблица SoccerGuidely + Kingstoptips. «Barcelona 25 goals in 5» (Soccermag) — ОШИБКА, у Барсы 18.
