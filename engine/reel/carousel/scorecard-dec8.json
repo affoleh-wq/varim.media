@@ -1,0 +1,178 @@
+{
+"range": "8 Dec",
+"kicker": "UCL Tuesday scorecard",
+"title1": "9 games.",
+"title2": "Full time.",
+"sub": "Slavia scored five in Munich, Barça edged City and AEK–Gala ended 3–3. How many did you call?",
+"pages": [
+{
+"type": "cover"
+},
+{
+"type": "day",
+"day": "18:45 CET",
+"kicker": "Tuesday · early games",
+"matches": [
+{
+"league": "Champions League",
+"ko": "FT",
+"home": "Viking",
+"away": "Feyenoord",
+"code": {
+"home": "VIK",
+"away": "FEY"
+},
+"colors": {
+"home": "#002f6c",
+"away": "#e30613"
+},
+"score": "3–2"
+},
+{
+"league": "Champions League",
+"ko": "FT",
+"home": "Villarreal",
+"away": "Sabah",
+"code": {
+"home": "VIL",
+"away": "SAB"
+},
+"colors": {
+"home": "#ffe667",
+"away": "#3a3f4b"
+},
+"score": "4–2",
+"note": "Ayoze Pérez scores twice"
+},
+{
+"league": "Champions League",
+"ko": "FT",
+"home": "AEK",
+"away": "Galatasaray",
+"code": {
+"home": "AEK",
+"away": "GAL"
+},
+"colors": {
+"home": "#ffd200",
+"away": "#a90432"
+},
+"score": "3–3"
+}
+]
+},
+{
+"type": "day",
+"day": "Shock of the night",
+"kicker": "Tuesday · 21:00 CET",
+"matches": [
+{
+"league": "Champions League",
+"ko": "FT",
+"home": "Bayern",
+"away": "Slavia Prague",
+"code": {
+"home": "BAY",
+"away": "SLA"
+},
+"colors": {
+"home": "#dc052d",
+"away": "#f2f2f2"
+},
+"score": "3–5"
+},
+{
+"league": "Champions League",
+"ko": "FT",
+"home": "Napoli",
+"away": "Club Brugge",
+"code": {
+"home": "NAP",
+"away": "BRU"
+},
+"colors": {
+"home": "#12a0d7",
+"away": "#0072bc"
+},
+"score": "2–1",
+"note": "De Bruyne penalty"
+},
+{
+"league": "Champions League",
+"ko": "FT",
+"home": "Roma",
+"away": "Sporting",
+"code": {
+"home": "ROM",
+"away": "SCP"
+},
+"colors": {
+"home": "#8e1f2f",
+"away": "#00804a"
+},
+"score": "0–0"
+}
+]
+},
+{
+"type": "day",
+"day": "The big three",
+"kicker": "Tuesday · 21:00 CET",
+"matches": [
+{
+"league": "Champions League",
+"ko": "FT",
+"home": "Man United",
+"away": "RB Leipzig",
+"code": {
+"home": "MUN",
+"away": "RBL"
+},
+"colors": {
+"home": "#da291c",
+"away": "#f2f2f2"
+},
+"score": "1–1",
+"note": "Mount, then Baku"
+},
+{
+"league": "Champions League",
+"ko": "FT",
+"home": "Aston Villa",
+"away": "PSG",
+"code": {
+"home": "AVL",
+"away": "PSG"
+},
+"colors": {
+"home": "#670e36",
+"away": "#004170"
+},
+"score": "1–1"
+},
+{
+"league": "Champions League",
+"ko": "FT",
+"home": "Barcelona",
+"away": "Man City",
+"code": {
+"home": "BAR",
+"away": "MCI"
+},
+"colors": {
+"home": "#004d98",
+"away": "#6cabdd"
+},
+"score": "2–1"
+}
+]
+},
+{
+"type": "cta",
+"t1": "How many<br>did you get?",
+"t2": "x / 9?",
+"t3": "Tell us below — and call tonight's 9 next."
+}
+],
+"foot": "Final scores · 18+"
+}

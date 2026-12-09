@@ -1,0 +1,166 @@
+{
+"range": "9 Dec",
+"kicker": "Champions League tonight",
+"title1": "9 more.",
+"title2": "Call them all.",
+"sub": "Matchday 6, night two. Arsenal v Real Madrid, Dortmund v Inter, Liverpool v Porto. Swipe, then drop your scores.",
+"pages": [
+{
+"type": "cover"
+},
+{
+"type": "day",
+"day": "Opening act",
+"kicker": "Wednesday · 18:45 & 21:00 CET",
+"matches": [
+{
+"league": "Champions League",
+"ko": "18:45",
+"home": "Real Betis",
+"away": "Como",
+"code": {
+"home": "BET",
+"away": "COM"
+},
+"colors": {
+"home": "#00954c",
+"away": "#1e5aa8"
+}
+},
+{
+"league": "Champions League",
+"ko": "18:45",
+"home": "Slovan",
+"away": "Shakhtar",
+"code": {
+"home": "SLO",
+"away": "SHA"
+},
+"colors": {
+"home": "#1d5ba4",
+"away": "#f47920"
+}
+},
+{
+"league": "Champions League",
+"ko": "21:00",
+"home": "Stuttgart",
+"away": "Lille",
+"code": {
+"home": "VFB",
+"away": "LIL"
+},
+"colors": {
+"home": "#f2f2f2",
+"away": "#e01e13"
+}
+}
+]
+},
+{
+"type": "day",
+"day": "21:00 CET",
+"kicker": "Wednesday · late games",
+"matches": [
+{
+"league": "Champions League",
+"ko": "21:00",
+"home": "PSV",
+"away": "Atlético",
+"code": {
+"home": "PSV",
+"away": "ATM"
+},
+"colors": {
+"home": "#e2001a",
+"away": "#cb3524"
+}
+},
+{
+"league": "Champions League",
+"ko": "21:00",
+"home": "Lens",
+"away": "Bodø/Glimt",
+"code": {
+"home": "RCL",
+"away": "BOD"
+},
+"colors": {
+"home": "#d81e05",
+"away": "#fde100"
+}
+},
+{
+"league": "Champions League",
+"ko": "21:00",
+"home": "LASK",
+"away": "Fenerbahçe",
+"code": {
+"home": "LAS",
+"away": "FEN"
+},
+"colors": {
+"home": "#111111",
+"away": "#002d72"
+}
+}
+]
+},
+{
+"type": "day",
+"day": "The big three",
+"kicker": "Wednesday · 21:00 CET",
+"matches": [
+{
+"league": "Champions League",
+"ko": "21:00",
+"home": "Liverpool",
+"away": "Porto",
+"code": {
+"home": "LIV",
+"away": "POR"
+},
+"colors": {
+"home": "#c8102e",
+"away": "#003d8f"
+}
+},
+{
+"league": "Champions League",
+"ko": "21:00",
+"home": "Dortmund",
+"away": "Inter",
+"code": {
+"home": "BVB",
+"away": "INT"
+},
+"colors": {
+"home": "#fde100",
+"away": "#0a3d91"
+}
+},
+{
+"league": "Champions League",
+"ko": "21:00",
+"home": "Arsenal",
+"away": "Real Madrid",
+"code": {
+"home": "ARS",
+"away": "RMA"
+},
+"colors": {
+"home": "#ef0107",
+"away": "#f2f2f2"
+}
+}
+]
+},
+{
+"type": "cta",
+"t1": "9 scores.<br>One comment.",
+"t2": "Your calls?",
+"t3": "Drop all 9 below — we check them tomorrow."
+}
+],
+"foot": "Kick-off times: CET · 18+"
+}
