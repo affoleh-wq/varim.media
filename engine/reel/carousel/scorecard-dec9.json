@@ -1,0 +1,180 @@
+{
+"range": "9 Dec",
+"kicker": "UCL Wednesday scorecard",
+"title1": "9 games.",
+"title2": "Full time.",
+"sub": "Real Madrid won 4–2 at Arsenal, Porto won at Anfield, Beier won it for Dortmund at 90+5. How many did you call?",
+"pages": [
+{
+"type": "cover"
+},
+{
+"type": "day",
+"day": "Opening act",
+"kicker": "Wednesday · 18:45 & 21:00 CET",
+"matches": [
+{
+"league": "Champions League",
+"ko": "FT",
+"home": "Real Betis",
+"away": "Como",
+"code": {
+"home": "BET",
+"away": "COM"
+},
+"colors": {
+"home": "#00954c",
+"away": "#1e5aa8"
+},
+"score": "0–0"
+},
+{
+"league": "Champions League",
+"ko": "FT",
+"home": "Slovan",
+"away": "Shakhtar",
+"code": {
+"home": "SLO",
+"away": "SHA"
+},
+"colors": {
+"home": "#1d5ba4",
+"away": "#f47920"
+},
+"score": "0–3",
+"note": "Alisson, Marlon Gomes, Meirelles"
+},
+{
+"league": "Champions League",
+"ko": "FT",
+"home": "Stuttgart",
+"away": "Lille",
+"code": {
+"home": "VFB",
+"away": "LIL"
+},
+"colors": {
+"home": "#f2f2f2",
+"away": "#e01e13"
+},
+"score": "0–1",
+"note": "Ueda after 3 minutes"
+}
+]
+},
+{
+"type": "day",
+"day": "21:00 CET",
+"kicker": "Wednesday · late games",
+"matches": [
+{
+"league": "Champions League",
+"ko": "FT",
+"home": "PSV",
+"away": "Atlético",
+"code": {
+"home": "PSV",
+"away": "ATM"
+},
+"colors": {
+"home": "#e2001a",
+"away": "#cb3524"
+},
+"score": "1–1",
+"note": "Pepi"
+},
+{
+"league": "Champions League",
+"ko": "FT",
+"home": "Lens",
+"away": "Bodø/Glimt",
+"code": {
+"home": "RCL",
+"away": "BOD"
+},
+"colors": {
+"home": "#d81e05",
+"away": "#fde100"
+},
+"score": "4–0",
+"note": "Thauvin twice"
+},
+{
+"league": "Champions League",
+"ko": "FT",
+"home": "LASK",
+"away": "Fenerbahçe",
+"code": {
+"home": "LAS",
+"away": "FEN"
+},
+"colors": {
+"home": "#111111",
+"away": "#002d72"
+},
+"score": "2–2"
+}
+]
+},
+{
+"type": "day",
+"day": "The big three",
+"kicker": "Wednesday · 21:00 CET",
+"matches": [
+{
+"league": "Champions League",
+"ko": "FT",
+"home": "Liverpool",
+"away": "Porto",
+"code": {
+"home": "LIV",
+"away": "POR"
+},
+"colors": {
+"home": "#c8102e",
+"away": "#003d8f"
+},
+"score": "1–2"
+},
+{
+"league": "Champions League",
+"ko": "FT",
+"home": "Dortmund",
+"away": "Inter",
+"code": {
+"home": "BVB",
+"away": "INT"
+},
+"colors": {
+"home": "#fde100",
+"away": "#0a3d91"
+},
+"score": "2–1",
+"note": "Beier, 90+5"
+},
+{
+"league": "Champions League",
+"ko": "FT",
+"home": "Arsenal",
+"away": "Real Madrid",
+"code": {
+"home": "ARS",
+"away": "RMA"
+},
+"colors": {
+"home": "#ef0107",
+"away": "#f2f2f2"
+},
+"score": "2–4"
+}
+]
+},
+{
+"type": "cta",
+"t1": "How many<br>did you get?",
+"t2": "x / 9?",
+"t3": "Tell us below — and call tonight's Europa League next."
+}
+],
+"foot": "Final scores · 18+"
+}
