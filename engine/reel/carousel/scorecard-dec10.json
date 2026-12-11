@@ -1,0 +1,197 @@
+{
+"range": "10 Dec",
+"kicker": "Europa League scorecard",
+"title1": "10 more.",
+"title2": "Full time.",
+"sub": "Hoffenheim won 4–1 in Brussels, NEC won 3–2 in Armenia, Levski and Lillestrøm drew 3–3. How many did you call?",
+"pages": [
+{
+"type": "cover"
+},
+{
+"type": "day",
+"day": "18:45 CET",
+"kicker": "Thursday · early games",
+"matches": [
+{
+"league": "Europa League",
+"ko": "FT",
+"home": "AZ",
+"away": "Sturm Graz",
+"code": {
+"home": "AZ",
+"away": "STU"
+},
+"colors": {
+"home": "#d40000",
+"away": "#111111"
+},
+"score": "1–0"
+},
+{
+"league": "Europa League",
+"ko": "FT",
+"home": "Ararat-Armenia",
+"away": "NEC",
+"code": {
+"home": "ARA",
+"away": "NEC"
+},
+"colors": {
+"home": "#e30613",
+"away": "#cc0000"
+},
+"score": "2–3"
+},
+{
+"league": "Europa League",
+"ko": "FT",
+"home": "Anderlecht",
+"away": "Hoffenheim",
+"code": {
+"home": "AND",
+"away": "TSG"
+},
+"colors": {
+"home": "#4f2d7f",
+"away": "#1c63b7"
+},
+"score": "1–4"
+}
+]
+},
+{
+"type": "day",
+"day": "18:45 & 21:00",
+"kicker": "Thursday",
+"matches": [
+{
+"league": "Europa League",
+"ko": "FT",
+"home": "Rennes",
+"away": "Dinamo Zagreb",
+"code": {
+"home": "REN",
+"away": "DZG"
+},
+"colors": {
+"home": "#e13327",
+"away": "#0a4ea2"
+},
+"score": "2–1"
+},
+{
+"league": "Europa League",
+"ko": "FT",
+"home": "Salzburg",
+"away": "Sparta Praha",
+"code": {
+"home": "RBS",
+"away": "SPA"
+},
+"colors": {
+"home": "#f2f2f2",
+"away": "#a0002a"
+},
+"score": "1–0"
+},
+{
+"league": "Europa League",
+"ko": "FT",
+"home": "Lech Poznań",
+"away": "Ferencváros",
+"code": {
+"home": "LPO",
+"away": "FTC"
+},
+"colors": {
+"home": "#1b5ea8",
+"away": "#1f8a3c"
+},
+"score": "2–1"
+}
+]
+},
+{
+"type": "day",
+"day": "21:00 CET",
+"kicker": "Thursday · late games",
+"matches": [
+{
+"league": "Europa League",
+"ko": "FT",
+"home": "Celje",
+"away": "Olympiacos",
+"code": {
+"home": "CEJ",
+"away": "OLY"
+},
+"colors": {
+"home": "#f7d117",
+"away": "#d0102c"
+},
+"score": "1–1"
+},
+{
+"league": "Europa League",
+"ko": "FT",
+"home": "Lyon",
+"away": "Union SG",
+"code": {
+"home": "OL",
+"away": "USG"
+},
+"colors": {
+"home": "#f2f2f2",
+"away": "#ffd200"
+},
+"score": "2–2"
+}
+]
+},
+{
+"type": "day",
+"day": "21:00 CET",
+"kicker": "Thursday · late games",
+"matches": [
+{
+"league": "Europa League",
+"ko": "FT",
+"home": "Levski Sofia",
+"away": "Lillestrøm",
+"code": {
+"home": "LEV",
+"away": "LSK"
+},
+"colors": {
+"home": "#0047ab",
+"away": "#ffd200"
+},
+"score": "3–3"
+},
+{
+"league": "Europa League",
+"ko": "FT",
+"home": "Real Sociedad",
+"away": "Torreense",
+"code": {
+"home": "RSO",
+"away": "TOR"
+},
+"colors": {
+"home": "#0067b1",
+"away": "#0b7a3e"
+},
+"score": "3–2"
+}
+]
+},
+{
+"type": "cta",
+"t1": "How many<br>did you get?",
+"t2": "x / 10?",
+"t3": "Tell us below — and call tonight's games next."
+}
+],
+"foot": "Final scores · 18+"
+}

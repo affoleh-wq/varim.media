@@ -1,0 +1,172 @@
+{
+"range": "12–13 Dec",
+"kicker": "Big games this weekend",
+"title1": "8 games.",
+"title2": "Call them all.",
+"sub": "A Paris derby, the Rome derby, Lyon v Marseille and City v Chelsea. Swipe, then drop your scores.",
+"pages": [
+{
+"type": "cover"
+},
+{
+"type": "day",
+"day": "Saturday",
+"kicker": "12 December",
+"matches": [
+{
+"league": "Ligue 1 · Paris derby",
+"ko": "17:15",
+"home": "PSG",
+"away": "Paris FC",
+"code": {
+"home": "PSG",
+"away": "PFC"
+},
+"colors": {
+"home": "#004170",
+"away": "#8fb8e8"
+}
+},
+{
+"league": "Premier League",
+"ko": "18:30",
+"home": "Man City",
+"away": "Chelsea",
+"code": {
+"home": "MCI",
+"away": "CHE"
+},
+"colors": {
+"home": "#6cabdd",
+"away": "#034694"
+}
+},
+{
+"league": "La Liga",
+"ko": "18:30",
+"home": "Málaga",
+"away": "Barcelona",
+"code": {
+"home": "MAL",
+"away": "BAR"
+},
+"colors": {
+"home": "#5aa7de",
+"away": "#004d98"
+},
+"kit": [
+{
+"pat": "stripes",
+"c2": "#ffffff"
+},
+{
+"pat": "stripes",
+"c2": "#a50044"
+}
+]
+}
+]
+},
+{
+"type": "day",
+"day": "Sunday",
+"kicker": "13 December",
+"matches": [
+{
+"league": "Serie A · Rome derby",
+"ko": "12:30",
+"home": "Lazio",
+"away": "Roma",
+"code": {
+"home": "LAZ",
+"away": "ROM"
+},
+"colors": {
+"home": "#87d8f7",
+"away": "#8e1f2f"
+}
+},
+{
+"league": "Bundesliga",
+"ko": "17:30",
+"home": "Hoffenheim",
+"away": "Bayern",
+"code": {
+"home": "TSG",
+"away": "FCB"
+},
+"colors": {
+"home": "#1c63b7",
+"away": "#dc052d"
+}
+},
+{
+"league": "Ligue 1 · Olympico",
+"ko": "20:45",
+"home": "Lyon",
+"away": "Marseille",
+"code": {
+"home": "OL",
+"away": "OM"
+},
+"colors": {
+"home": "#f2f2f2",
+"away": "#2faee0"
+}
+}
+]
+},
+{
+"type": "day",
+"day": "Sunday night",
+"kicker": "13 December",
+"matches": [
+{
+"league": "Serie A",
+"ko": "20:45",
+"home": "Napoli",
+"away": "Milan",
+"code": {
+"home": "NAP",
+"away": "MIL"
+},
+"colors": {
+"home": "#12a0d7",
+"away": "#d0102c"
+},
+"kit": [
+{
+"pat": "plain",
+"c2": "#ffffff"
+},
+{
+"pat": "stripes",
+"c2": "#111111"
+}
+]
+},
+{
+"league": "La Liga",
+"ko": "21:00",
+"home": "Real Madrid",
+"away": "Osasuna",
+"code": {
+"home": "RMA",
+"away": "OSA"
+},
+"colors": {
+"home": "#f2f2f2",
+"away": "#d91a21"
+}
+}
+]
+},
+{
+"type": "cta",
+"t1": "8 scores.<br>One comment.",
+"t2": "Your calls?",
+"t3": "Drop all 8 below — we check them Monday."
+}
+],
+"foot": "Kick-off times: CET · 18+"
+}
