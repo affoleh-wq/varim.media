@@ -1,0 +1,397 @@
+{
+"range": "12 Dec",
+"kicker": "Saturday's other games",
+"title1": "15 more.",
+"title2": "Call them all.",
+"sub": "Beyond our 8 big previews: Fulham v Brentford, Ipswich v Newcastle, Gladbach v Frankfurt, Nice v Lens and more. Swipe, then drop your scores.",
+"pages": [
+{
+"type": "cover"
+},
+{
+"type": "day",
+"day": "14:00–15:30",
+"kicker": "Saturday · early games",
+"matches": [
+{
+"league": "La Liga",
+"ko": "14:00",
+"home": "Levante",
+"away": "Alavés",
+"code": {
+"home": "LEV",
+"away": "ALA"
+},
+"colors": {
+"home": "#a6192e",
+"away": "#1f4fa3"
+},
+"kit": [
+{
+"pat": "halves",
+"c2": "#003c71"
+},
+{
+"pat": "stripes",
+"c2": "#ffffff"
+}
+]
+},
+{
+"league": "Serie A",
+"ko": "15:00",
+"home": "Cagliari",
+"away": "Venezia",
+"code": {
+"home": "CAG",
+"away": "VEN"
+},
+"colors": {
+"home": "#a6192e",
+"away": "#111111"
+},
+"kit": [
+{
+"pat": "halves",
+"c2": "#002b5c"
+},
+{
+"pat": "band",
+"c2": "#f47920"
+}
+]
+},
+{
+"league": "Bundesliga",
+"ko": "15:30",
+"home": "Stuttgart",
+"away": "Union Berlin",
+"code": {
+"home": "VFB",
+"away": "FCU"
+},
+"colors": {
+"home": "#f2f2f2",
+"away": "#d4011d"
+},
+"kit": [
+{
+"pat": "band",
+"c2": "#e32219"
+},
+{
+"pat": "plain",
+"c2": "#ffffff"
+}
+]
+},
+{
+"league": "Bundesliga",
+"ko": "15:30",
+"home": "Köln",
+"away": "RB Leipzig",
+"code": {
+"home": "KOE",
+"away": "RBL"
+},
+"colors": {
+"home": "#f2f2f2",
+"away": "#f2f2f2"
+},
+"kit": [
+{
+"pat": "plain",
+"c2": "#ed1c24"
+},
+{
+"pat": "plain",
+"c2": "#dd0741"
+}
+]
+}
+]
+},
+{
+"type": "day",
+"day": "15:30–18:30",
+"kicker": "Saturday · afternoon",
+"matches": [
+{
+"league": "Bundesliga",
+"ko": "15:30",
+"home": "Paderborn",
+"away": "Elversberg",
+"code": {
+"home": "PAD",
+"away": "SVE"
+},
+"colors": {
+"home": "#0a4ea2",
+"away": "#f2f2f2"
+},
+"kit": [
+{
+"pat": "plain",
+"c2": "#111111"
+},
+{
+"pat": "plain",
+"c2": "#111111"
+}
+]
+},
+{
+"league": "Premier League",
+"ko": "16:00",
+"home": "Fulham",
+"away": "Brentford",
+"code": {
+"home": "FUL",
+"away": "BRE"
+},
+"colors": {
+"home": "#f2f2f2",
+"away": "#e30613"
+},
+"kit": [
+{
+"pat": "plain",
+"c2": "#111111"
+},
+{
+"pat": "stripes",
+"c2": "#ffffff"
+}
+]
+},
+{
+"league": "Premier League",
+"ko": "16:00",
+"home": "Ipswich",
+"away": "Newcastle",
+"code": {
+"home": "IPS",
+"away": "NEW"
+},
+"colors": {
+"home": "#0044a9",
+"away": "#111111"
+},
+"kit": [
+{
+"pat": "plain",
+"c2": "#ffffff"
+},
+{
+"pat": "stripes",
+"c2": "#ffffff"
+}
+]
+},
+{
+"league": "La Liga",
+"ko": "16:15",
+"home": "Villarreal",
+"away": "Rayo",
+"code": {
+"home": "VIL",
+"away": "RAY"
+},
+"colors": {
+"home": "#ffe667",
+"away": "#f2f2f2"
+},
+"kit": [
+{
+"pat": "plain",
+"c2": "#005187"
+},
+{
+"pat": "sash",
+"c2": "#e30613"
+}
+]
+}
+]
+},
+{
+"type": "day",
+"day": "18:00–20:45",
+"kicker": "Saturday · evening",
+"matches": [
+{
+"league": "Serie A",
+"ko": "18:00",
+"home": "Lecce",
+"away": "Sassuolo",
+"code": {
+"home": "LEC",
+"away": "SAS"
+},
+"colors": {
+"home": "#ffd200",
+"away": "#00a752"
+},
+"kit": [
+{
+"pat": "stripes",
+"c2": "#d71920"
+},
+{
+"pat": "stripes",
+"c2": "#111111"
+}
+]
+},
+{
+"league": "Bundesliga",
+"ko": "18:30",
+"home": "Gladbach",
+"away": "Frankfurt",
+"code": {
+"home": "BMG",
+"away": "SGE"
+},
+"colors": {
+"home": "#f2f2f2",
+"away": "#111111"
+},
+"kit": [
+{
+"pat": "plain",
+"c2": "#111111"
+},
+{
+"pat": "plain",
+"c2": "#e1000f"
+}
+]
+},
+{
+"league": "Ligue 1",
+"ko": "20:45",
+"home": "Nice",
+"away": "Lens",
+"code": {
+"home": "NIC",
+"away": "RCL"
+},
+"colors": {
+"home": "#d71920",
+"away": "#d81e05"
+},
+"kit": [
+{
+"pat": "stripes",
+"c2": "#111111"
+},
+{
+"pat": "stripes",
+"c2": "#ffd400"
+}
+]
+},
+{
+"league": "Ligue 1",
+"ko": "20:45",
+"home": "Angers",
+"away": "Strasbourg",
+"code": {
+"home": "SCO",
+"away": "RCS"
+},
+"colors": {
+"home": "#f2f2f2",
+"away": "#1f5ba8"
+},
+"kit": [
+{
+"pat": "stripes",
+"c2": "#111111"
+},
+{
+"pat": "plain",
+"c2": "#ffffff"
+}
+]
+}
+]
+},
+{
+"type": "day",
+"day": "20:45–21:00",
+"kicker": "Saturday · late games",
+"matches": [
+{
+"league": "Ligue 1",
+"ko": "20:45",
+"home": "Brest",
+"away": "Troyes",
+"code": {
+"home": "BRE",
+"away": "TRO"
+},
+"colors": {
+"home": "#d71920",
+"away": "#1f4fa3"
+}
+},
+{
+"league": "Ligue 1",
+"ko": "20:45",
+"home": "Le Havre",
+"away": "Le Mans",
+"code": {
+"home": "HAC",
+"away": "LMS"
+},
+"colors": {
+"home": "#8ac3ee",
+"away": "#d71920"
+},
+"kit": [
+{
+"pat": "halves",
+"c2": "#1d3c6e"
+},
+{
+"pat": "plain",
+"c2": "#ffd200"
+}
+]
+},
+{
+"league": "La Liga",
+"ko": "21:00",
+"home": "Real Betis",
+"away": "Racing",
+"code": {
+"home": "BET",
+"away": "RAC"
+},
+"colors": {
+"home": "#00954c",
+"away": "#f2f2f2"
+},
+"kit": [
+{
+"pat": "stripes",
+"c2": "#ffffff"
+},
+{
+"pat": "plain",
+"c2": "#111111"
+}
+]
+}
+]
+},
+{
+"type": "cta",
+"t1": "15 scores.<br>One comment.",
+"t2": "Your calls?",
+"t3": "Drop them below — we check them Monday."
+}
+],
+"foot": "Kick-off times: CET · 18+"
+}
