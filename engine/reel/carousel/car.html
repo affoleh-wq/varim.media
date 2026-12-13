@@ -24,7 +24,7 @@ if(page.type=='cover'){
   <div class="bs" style="font-size:210px;margin-top:24px">${D.title1}</div>
   <div class="bs" style="font-size:150px;color:#e60023;margin-top:10px">${D.title2}</div>
   <div style="font-size:38px;font-weight:600;margin-top:40px;color:#bdbdc4;max-width:900px">${D.sub}</div>
-  <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin-top:70px">${all.map((m,i)=>`<div style="display:flex;flex-direction:column;align-items:center;gap:8px">${cr(m,'home',90,'c'+i)}<span class="cap" style="font-size:13px;letter-spacing:2px">${m.code.home}</span></div>`).join('')}</div>
+  <div style="display:grid;grid-template-columns:repeat(${all.length>14?9:7},1fr);gap:14px;margin-top:70px">${all.map((m,i)=>`<div style="display:flex;flex-direction:column;align-items:center;gap:8px">${cr(m,'home',all.length>14?76:90,'c'+i)}<span class="cap" style="font-size:13px;letter-spacing:2px">${m.code.home}</span></div>`).join('')}</div>
  </div>`+foot;}
 if(page.type=='day'){
  h=stripe(page.matches.map(m=>m.colors.home))+topB+`<div class="ab" style="left:64px;right:64px;top:180px">

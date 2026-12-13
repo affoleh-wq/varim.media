@@ -1,0 +1,462 @@
+{
+"range": "13 Dec",
+"kicker": "Sunday's other games",
+"title1": "17 more.",
+"title2": "Call them all.",
+"sub": "Beyond our 8 big previews: Inter v Torino, Fenerbahçe v Trabzonspor, Werder v Leverkusen, the Scottish League Cup final and more. Swipe, then drop your scores.",
+"pages": [
+{
+"type": "cover"
+},
+{
+"type": "day",
+"day": "12:15–15:00",
+"kicker": "Sunday · early games",
+"matches": [
+{
+"league": "Eredivisie",
+"ko": "12:15",
+"home": "PSV",
+"away": "Telstar",
+"code": {
+"home": "PSV",
+"away": "TEL"
+},
+"colors": {
+"home": "#e2001a",
+"away": "#f2f2f2"
+},
+"kit": [
+{
+"pat": "stripes",
+"c2": "#ffffff"
+},
+{
+"pat": "plain",
+"c2": "#e2001a"
+}
+]
+},
+{
+"league": "Eredivisie",
+"ko": "14:30",
+"home": "Groningen",
+"away": "Feyenoord",
+"code": {
+"home": "GRO",
+"away": "FEY"
+},
+"colors": {
+"home": "#00a650",
+"away": "#e30613"
+},
+"kit": [
+{
+"pat": "plain",
+"c2": "#ffffff"
+},
+{
+"pat": "halves",
+"c2": "#ffffff"
+}
+]
+},
+{
+"league": "Premier League",
+"ko": "15:00",
+"home": "Brighton",
+"away": "Everton",
+"code": {
+"home": "BHA",
+"away": "EVE"
+},
+"colors": {
+"home": "#0057b8",
+"away": "#003399"
+},
+"kit": [
+{
+"pat": "stripes",
+"c2": "#ffffff"
+},
+{
+"pat": "plain",
+"c2": "#ffffff"
+}
+]
+},
+{
+"league": "Premier League",
+"ko": "15:00",
+"home": "Sunderland",
+"away": "Forest",
+"code": {
+"home": "SUN",
+"away": "NFO"
+},
+"colors": {
+"home": "#eb172b",
+"away": "#dd0000"
+},
+"kit": [
+{
+"pat": "stripes",
+"c2": "#ffffff"
+},
+{
+"pat": "plain",
+"c2": "#ffffff"
+}
+]
+}
+]
+},
+{
+"type": "day",
+"day": "15:00–16:00",
+"kicker": "Sunday · afternoon",
+"matches": [
+{
+"league": "Serie A",
+"ko": "15:00",
+"home": "Inter",
+"away": "Torino",
+"code": {
+"home": "INT",
+"away": "TOR"
+},
+"colors": {
+"home": "#0a3d91",
+"away": "#8a1e03"
+},
+"kit": [
+{
+"pat": "stripes",
+"c2": "#111111"
+},
+{
+"pat": "plain",
+"c2": "#ffffff"
+}
+]
+},
+{
+"league": "Ligue 1",
+"ko": "15:00",
+"home": "Lorient",
+"away": "Lille",
+"code": {
+"home": "FCL",
+"away": "LIL"
+},
+"colors": {
+"home": "#f47920",
+"away": "#e01e13"
+},
+"kit": [
+{
+"pat": "plain",
+"c2": "#111111"
+},
+{
+"pat": "plain",
+"c2": "#1d2d5c"
+}
+]
+},
+{
+"league": "Bundesliga",
+"ko": "15:30",
+"home": "Mainz",
+"away": "Freiburg",
+"code": {
+"home": "M05",
+"away": "SCF"
+},
+"colors": {
+"home": "#c3141e",
+"away": "#111111"
+},
+"kit": [
+{
+"pat": "plain",
+"c2": "#ffffff"
+},
+{
+"pat": "plain",
+"c2": "#e2001a"
+}
+]
+},
+{
+"league": "League Cup final",
+"ko": "16:00",
+"home": "Hibernian",
+"away": "Rangers",
+"code": {
+"home": "HIB",
+"away": "RAN"
+},
+"colors": {
+"home": "#006a3d",
+"away": "#1b458f"
+},
+"kit": [
+{
+"pat": "plain",
+"c2": "#ffffff"
+},
+{
+"pat": "plain",
+"c2": "#ffffff"
+}
+]
+}
+]
+},
+{
+"type": "day",
+"day": "16:15–17:30",
+"kicker": "Sunday · late afternoon",
+"matches": [
+{
+"league": "La Liga",
+"ko": "16:15",
+"home": "Deportivo",
+"away": "Athletic",
+"code": {
+"home": "DEP",
+"away": "ATH"
+},
+"colors": {
+"home": "#1f4fa3",
+"away": "#ee2523"
+},
+"kit": [
+{
+"pat": "stripes",
+"c2": "#ffffff"
+},
+{
+"pat": "stripes",
+"c2": "#ffffff"
+}
+]
+},
+{
+"league": "Süper Lig",
+"ko": "17:00",
+"home": "Fenerbahçe",
+"away": "Trabzonspor",
+"code": {
+"home": "FEN",
+"away": "TS"
+},
+"colors": {
+"home": "#002d72",
+"away": "#7a1f3d"
+},
+"kit": [
+{
+"pat": "stripes",
+"c2": "#fff200"
+},
+{
+"pat": "halves",
+"c2": "#5cbfeb"
+}
+]
+},
+{
+"league": "Ligue 1",
+"ko": "17:15",
+"home": "Rennes",
+"away": "Monaco",
+"code": {
+"home": "SRF",
+"away": "ASM"
+},
+"colors": {
+"home": "#e30613",
+"away": "#e2001a"
+},
+"kit": [
+{
+"pat": "plain",
+"c2": "#111111"
+},
+{
+"pat": "halves",
+"c2": "#ffffff"
+}
+]
+},
+{
+"league": "Premier League",
+"ko": "17:30",
+"home": "Coventry",
+"away": "Aston Villa",
+"code": {
+"home": "COV",
+"away": "AVL"
+},
+"colors": {
+"home": "#5bb5e8",
+"away": "#670e36"
+},
+"kit": [
+{
+"pat": "plain",
+"c2": "#ffffff"
+},
+{
+"pat": "plain",
+"c2": "#95bfe5"
+}
+]
+}
+]
+},
+{
+"type": "day",
+"day": "18:00–19:30",
+"kicker": "Sunday · evening",
+"matches": [
+{
+"league": "Serie A",
+"ko": "18:00",
+"home": "Parma",
+"away": "Fiorentina",
+"code": {
+"home": "PAR",
+"away": "FIO"
+},
+"colors": {
+"home": "#f2f2f2",
+"away": "#5b2a86"
+},
+"kit": [
+{
+"pat": "band",
+"c2": "#ffd200"
+},
+{
+"pat": "plain",
+"c2": "#ffffff"
+}
+]
+},
+{
+"league": "La Liga",
+"ko": "18:30",
+"home": "Real Sociedad",
+"away": "Getafe",
+"code": {
+"home": "RSO",
+"away": "GET"
+},
+"colors": {
+"home": "#0067b1",
+"away": "#004fa3"
+},
+"kit": [
+{
+"pat": "stripes",
+"c2": "#ffffff"
+},
+{
+"pat": "plain",
+"c2": "#ffffff"
+}
+]
+},
+{
+"league": "Bundesliga",
+"ko": "19:30",
+"home": "Werder",
+"away": "Leverkusen",
+"code": {
+"home": "SVW",
+"away": "B04"
+},
+"colors": {
+"home": "#1d9053",
+"away": "#e32221"
+},
+"kit": [
+{
+"pat": "plain",
+"c2": "#ffffff"
+},
+{
+"pat": "plain",
+"c2": "#111111"
+}
+]
+}
+]
+},
+{
+"type": "day",
+"day": "20:00–21:30",
+"kicker": "Sunday · late games",
+"matches": [
+{
+"league": "Eredivisie",
+"ko": "20:00",
+"home": "Ajax",
+"away": "Cambuur",
+"code": {
+"home": "AJA",
+"away": "CAM"
+},
+"colors": {
+"home": "#f2f2f2",
+"away": "#ffd200"
+},
+"kit": [
+{
+"pat": "band",
+"c2": "#d2122e"
+},
+{
+"pat": "plain",
+"c2": "#1f4fa3"
+}
+]
+},
+{
+"league": "Primeira Liga",
+"ko": "21:30",
+"home": "Porto",
+"away": "Estrela",
+"code": {
+"home": "POR",
+"away": "EST"
+},
+"colors": {
+"home": "#003d8f",
+"away": "#d71920"
+},
+"kit": [
+{
+"pat": "stripes",
+"c2": "#ffffff"
+},
+{
+"pat": "plain",
+"c2": "#00843d"
+}
+]
+}
+]
+},
+{
+"type": "cta",
+"t1": "17 scores.<br>One comment.",
+"t2": "Your calls?",
+"t3": "Drop them below — we check them tomorrow."
+}
+],
+"foot": "Kick-off times: CET · 18+"
+}
