@@ -304,3 +304,4 @@
 - Рилс v3 noModel, skip [3] (13.2 с; engine/reel/data/psg-sundowns.json), IG Reel + TikTok 13:00, Threads (обложка) 13:15 Chisinau. Stories/Pinterest не ставили.
 - Хук «13 years / Africa waited»: Sundowns — первый африканский клуб в финале клубного турнира FIFA со времён Raja Casablanca 2013 (Opta Analyst + SportPesa). Факты: полуфинал Palmeiras 0–0, 5–4 пен., Ronwen Williams отбил 2 пенальти (Opta Analyst + Particle); PSG — действующий обладатель (2025, Flamengo по пен.; Opta + SportPesa); PSG 11 побед подряд в Лиге 1 (Opta + наши данные 12.12: 10 подряд до 2–0 Paris FC). Личных встреч не было.
 - Итог без строки «The model said…». Имена на баннере: PSG, Sundowns.
+- 16.12 итог (баннер 16.12 20:23–20:31 Chisinau, Reel+Story+Threads+Pinterest): PSG 2–0 Sundowns (ESPN + FIFA + TimesLIVE + iDiski; Ferran Torres 44', Ndjantou 87' — TimesLIVE+iDiski; PSG сохранили трофей).
