@@ -330,3 +330,11 @@
 - ВНИМАНИЕ: varim /predictions/team/liverpool/ показывает Liverpool 1–0 Porto (9.12), а реально 1–2 (3 источника) — результаты на varim сверять.
 - Итог без строки «The model said…». Имена на баннере: Liverpool, Spurs.
 - 19.12 итог (баннер 20.12 ночью, Reel+Story+Threads+Pinterest): Liverpool 2–1 Tottenham (This is Anfield + TNT + ESPN + VAVEL; Gakpo дубль — This is Anfield + TNT; автор гола Spurs не брали). Имена: Liverpool, Spurs.
+
+## Итоги на 2026-12-20 (БЕЗ МОДЕЛИ — varim.net /matches/<slug>/: «A substantiated model estimate is not available»; встроенного браузера нет; данные — OpenSEO + веб, 2+ источника)
+- Arsenal – Manchester United · Premier League (MD16) · KO 2026-12-20 16:30 UTC (varim 16:30 UTC + Khel Now 4:30 PM GMT + Squawka 11:30 ET + Sports Mole/LBRD 4.30pm) · code ARS/MUN · colors #ef0107/#da291c · kit away plain #111111 (away2 #111111, чтобы два красных не сливались) · venue Emirates Stadium · модель: НЕТ · pinLink https://varim.net/matches/arsenal-vs-manchester-united-2026-12-20-1325447751/
+- Выбран как самый громкий матч дня. Другие 20.12: Atalanta–Napoli 19:45, Deportivo–Real Madrid 20:00, Celta–Atlético 15:15, Aberdeen–Celtic 12:00, Coupe de France (Lyon, Marseille, Lille) — не брали (1 ролик в день).
+- Рилс v3 noModel, все 4 сцены (17.6 с; engine/reel/data/arsenal-man-united.json), IG Reel + TikTok 13:00, Threads (обложка) 13:15 Chisinau. Stories/Pinterest не ставили. В IG-подписи — «Stats only, not a guarantee. 18+».
+- Хук «1st v 19th / but United won here in Jan»: Arsenal 1-е 34 очк., United 19-е 11 очк. (Khel Now + Squawka + allfootball «19th»); 2 победы в 15 (Khel «two wins, five draws and eight losses» + Squawka «won only 2 of 15»); последняя встреча Arsenal 2–3 United, 25.01.2026 на Emirates (varim H2H + Khel; LBRD ошибочно пишет Old Trafford). Форма: ARS W L D D D, MUN L D W L L (varim + Khel). United — Pochettino. Saka out (Khel + LBRD + Sports Mole).
+- Не брали (1 источник/противоречия): United пропускали во всех 15 турах (allfootball), Pochettino 0 побед в 8 на Emirates (allfootball), список травм United (источники расходятся).
+- Итог без строки «The model said…». Имена на баннере: Arsenal, Man Utd.
