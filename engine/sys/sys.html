@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:BS;src:url(__FONT__)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#080808;color:#fafafa;font-family:Inter,sans-serif}
+.bs{font-family:BS;text-transform:uppercase;line-height:.88}
+.cap{font-weight:800;font-size:22px;letter-spacing:5px;text-transform:uppercase;color:#bdbdc4}
+.ab{position:absolute}
+</style></head><body><div id="r" class="ab" style="inset:0"></div><script>
+/*CREST_JS*/
+const D=__DATA__,LOGO='__LOGO__';
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),eo=x=>1-Math.pow(1-cl(x),3),eb=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const p=(t,a,d=.4)=>cl((t-a)/d);
+const cr=(side,w,k)=>`<div style="width:${w}px">${crestFor(side,D.code[side],D.colors[side],side[0]+k)}</div>`;
+const frame=(inner,t)=>`<div class="ab" style="inset:0;background:radial-gradient(80% 40% at 50% 0%,${D.accent||'#e60023'}22,transparent 70%),#080808"></div>
+ <div class="ab" style="left:64px;right:64px;top:130px;display:flex;justify-content:space-between;align-items:center"><img src="${LOGO}" style="height:46px"><span class="cap" style="font-size:18px">${D.tag||''}</span></div>${inner}
+ <div class="ab" style="left:64px;right:64px;top:1500px;display:flex;justify-content:space-between"><span class="cap" style="font-size:16px">${D.league||''}</span><span class="cap" style="font-size:16px">varim.net · 18+</span></div>`;
+function QUIZ(t){ // question 0-2.6, countdown 2.6-5.6, reveal 5.6-8.6, cta 8.6-10.5
+ const q=eo(p(t,0,.5)), cd=t>=2.6&&t<5.6, rv=p(t,5.6,.35), cta=p(t,8.6,.4);
+ const n=cd?3-Math.floor(t-2.6):0, f=cd?(t-2.6)%1:0;
+ let h=`<div class="ab" style="left:64px;right:64px;top:300px;opacity:${q};transform:translateY(${(1-q)*60}px)">
+  <div class="cap" style="color:${D.accent||'#e60023'}">● ${D.kicker||'Guess it'}</div>
+  <div class="bs" style="font-size:118px;margin-top:24px">${D.q}</div></div>
+  <div class="ab" style="left:64px;right:64px;top:820px;display:flex;gap:24px;opacity:${q}">${(D.opts||[]).map((o,i)=>{const ok=i==D.ans&&rv>0, bad=i!=D.ans&&rv>0;return `<div style="flex:1;padding:34px 10px;border-radius:18px;text-align:center;border:3px solid ${ok?'#54d58a':'#2c2c33'};background:${ok?'#54d58a22':'#141418'};opacity:${bad?1-rv*0.7:1};transform:scale(${ok?1+0.08*Math.sin(rv*Math.PI):1})"><div class="cap" style="font-size:18px">${'ABC'[i]}</div><div class="bs" style="font-size:84px;margin-top:10px">${o}</div></div>`}).join('')}</div>`;
+ if(cd) h+=`<div class="ab" style="left:50%;top:1110px;width:260px;height:260px;margin-left:-130px"><svg viewBox="0 0 100 100" width="260" height="260"><circle cx="50" cy="50" r="44" fill="none" stroke="#2c2c33" stroke-width="6"/><circle cx="50" cy="50" r="44" fill="none" stroke="${D.accent||'#e60023'}" stroke-width="6" stroke-dasharray="276.5" stroke-dashoffset="${276.5*f}" transform="rotate(-90 50 50)"/></svg><div class="ab bs" style="inset:0;display:flex;align-items:center;justify-content:center;font-size:${150+40*(1-f)}px">${n}</div></div>`;
+ if(rv>0) h+=`<div class="ab" style="left:64px;right:64px;top:1110px;opacity:${rv};transform:translateY(${(1-eo(rv))*40}px)"><div class="cap" style="color:#54d58a">✓ ${D.revealCap||'Answer'}</div><div style="font-size:40px;font-weight:700;margin-top:16px;line-height:1.3">${D.explain}</div></div>`;
+ if(cta>0) h+=`<div class="ab" style="left:64px;right:64px;top:1330px;background:${D.accent||'#e60023'};padding:26px 34px;border-radius:6px;opacity:${cta};transform:scale(${0.9+0.1*eb(cta)})"><div class="bs" style="font-size:64px">${D.cta||'Got it? Comment A, B or C'}</div></div>`;
+ return frame(h,t);}
+function HOT(t){ // words appear 0-3.2, evidence 3.4-7.4, ask 7.6-10
+ const w=D.take.split(' '), per=3.0/w.length;
+ const words=w.map((x,i)=>{const a=eo(p(t,0.2+i*per,.25));const red=(D.red||[]).includes(i);return `<span style="display:inline-block;opacity:${a};transform:translateY(${(1-a)*50}px) scale(${0.8+0.2*a});color:${red?(D.accent||'#e60023'):'#fafafa'};margin-right:22px">${x}</span>`}).join('');
+ let h=`<div class="ab" style="left:64px;right:64px;top:290px"><div class="cap" style="color:${D.accent||'#e60023'}">🔥 Hot take</div><div class="bs" style="font-size:150px;margin-top:22px;line-height:.92">${words}</div></div>`;
+ h+=`<div class="ab" style="left:64px;right:64px;top:${D.evTop||930}px">${D.ev.map((e,i)=>{const a=eo(p(t,3.4+i*1.1,.35));return `<div style="display:flex;gap:24px;align-items:baseline;padding:20px 0;border-top:1px solid #2a2a2f;opacity:${a};transform:translateX(${(1-a)*-80}px)"><span class="bs" style="font-size:72px;color:${D.accent||'#e60023'};min-width:200px">${e[0]}</span><span style="font-size:34px;font-weight:600;color:#d7d7dc">${e[1]}</span></div>`}).join('')}</div>`;
+ const a=p(t,7.6,.4); if(a>0) h+=`<div class="ab" style="left:64px;right:64px;top:1340px;display:flex;gap:20px;opacity:${a};transform:scale(${0.9+0.1*eb(a)})"><div style="flex:1;background:#54d58a;color:#08110c;padding:26px;border-radius:6px;text-align:center" class="bs"><span style="font-size:64px">Agree 👍</span></div><div style="flex:1;background:${D.accent||'#e60023'};padding:26px;border-radius:6px;text-align:center" class="bs"><span style="font-size:64px">No way 👎</span></div></div>`;
+ return frame(h,t);}
+function KIN(t){ // one card per beat
+ const b=D.beat||0.85, i=Math.min(D.cards.length-1,Math.floor(t/b)), f=(t-i*b)/b, c=D.cards[i];
+ const s=1.25-0.25*eo(f*2.5), o=cl(f*6);
+ const flash=Math.max(0,1-f*5)*0.25;
+ let h=`<div class="ab" style="inset:0;background:${c.bg||'#080808'}"></div><div class="ab" style="inset:0;background:#fff;opacity:${flash}"></div>
+ <div class="ab" style="left:0;right:0;top:${c.crest?520:640}px;text-align:center;opacity:${o};transform:scale(${s})">
+  ${c.crest?`<div style="display:flex;justify-content:center;margin-bottom:40px">${cr(c.crest,220,'k'+i)}</div>`:''}
+  <div class="bs" style="font-size:${c.size||300}px;color:${c.color||'#fafafa'}">${c.big}</div>
+  <div class="bs" style="font-size:${c.subSize||84}px;margin-top:24px;color:${c.subColor||'#bdbdc4'}">${c.sub||''}</div></div>
+ <div class="ab" style="left:64px;right:64px;top:1460px;height:8px;background:#ffffff22"><div style="height:100%;width:${(i+f)/D.cards.length*100}%;background:${D.accent||'#e60023'}"></div></div>`;
+ return frame(h,t);}
+const F={QUIZ,HOT,KIN}[D.mode];
+window.setT=t=>{r.innerHTML=F(t)};setT(0);
+</script></body></html>
