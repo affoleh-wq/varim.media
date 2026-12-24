@@ -1,0 +1,11 @@
+{"tag":"VARiM STORIES","voice":"am_michael","speed":1.05,"sound":"tension","code":{"home":"FCB","away":"SLA"},"colors":{"home":"#dc052d","away":"#c8102e"},
+"lines":[
+{"say":"Slavia Prague had one point.","v":{"crest":["away"],"big":"1 point","size":200,"bigTop":860}},
+{"say":"Five Champions League games. Zero wins.","cap":"5 games. 0 wins.","v":{"big":"0 wins","size":260,"color":"#e60023"}},
+{"say":"Next stop: Munich.","v":{"crest":["home"],"big":"Munich","size":220,"bigTop":860,"glow":"#3a0610"}},
+{"say":"Everybody knew how this ends.","pause":0.8,"v":{}},
+{"say":"Bayern, three.","v":{"big":"3","size":520,"bigTop":620,"color":"#dc052d"}},
+{"say":"Slavia... five.","pause":0.9,"v":{"big":"5","size":620,"bigTop":560,"slam":true,"color":"#ffffff","glow":"#5a0a14"}},
+{"say":"Three, five. In Munich.","cap":"3–5. In Munich.","v":{"crest":["home","away"],"crestW":220,"big":"3 – 5","size":260,"bigTop":800}},
+{"say":"Football doesn't read the script.","pause":0.5,"v":{}},
+{"say":"Who's your underdog this season?","v":{"big":"Your underdog?","size":150,"color":"#ffd400"}}]}
