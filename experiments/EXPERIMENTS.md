@@ -42,3 +42,12 @@ IG-тест трендового звука: по вт/чт/сб в instagramDat
 
 ## Как судим (недельный отчёт)
 Средние просмотры/досмотр по system и sound отдельно (TikTok, IG), Threads — по T-системам. Через 2 недели: 2 лучшие системы и 2 лучших звука остаются, остальные выкидываем, пробуем 2 новые.
+
+## ЗАМЕНА с 25.12 (решение: «вау/дофамин», пользователь отдал решение мне)
+Видео-системы S2–S4 и Plinko отклонены пользователем как «не прикольно». Основной видео-формат теперь — **VARiM Stories** (engine/story):
+- 20–30 с драматичная история: андердог, крах, рекорд, серия. Голос рассказчика (Kokoro, офлайн), субтитры по словам, «удар» в кульминации (slam: вспышка + тряска + бас), музыка приглушается под голос.
+- Источник историй — реальные результаты последних дней (итоги в LEARNINGS / проверенные 2 источниками). Структура: крючок (цифра-шок) → ожидание → поворот (slam) → вывод → вопрос.
+- Ротация: голоса am_michael / am_adam / bm_george; звуки tension / epic / phonk. Записывать в log.csv (system=STORY, sound=<звук>+<голос>).
+- Установка в каждом запуске: `pip install -q --break-system-packages kokoro-onnx soundfile`; модели: `curl -sL -o /tmp/kokoro.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx` и `curl -sL -o /tmp/kv.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin`.
+- Рендер: `python3 engine/story/run.py <json> <out.mp4>`, пример engine/story/example_slavia.json; кадры: `STILL=1.5,9.6,12.6 python3 engine/story/run.py <json> /tmp/chk`.
+- 1 видео в день (IG Reel + TikTok 13:00). Threads — 3 текстовых поста в день, как выше.
