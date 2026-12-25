@@ -215,3 +215,9 @@
 - Хук «At Hull: / Liverpool lost last 3»: Analyst/Opta «beaten in each of their last three PL meetings on home soil» + Redmen 2017 «Hull won previous two home meetings» + BBC/Guardian/Sky 2–0 04.02.2017. Hull дома W3 D5 (Analyst + Metro «not lost at home since promoted»). Liverpool 29 очк., 8 от Arsenal 37 (Metro + AP). Форма HUL L W W D W (varim + Analyst «6-game unbeaten run ended at City»), LIV W W D L L (varim, но Porto исправлено на поражение — Standard «Champions League defeat by Porto»). Out: Gravenberch, Ekitike (Standard + Metro/ранее SM).
 - Сцена 1: факты «8 pts off top» и «Sat 18:30 CET» переносились на 2 строки — заменены на «29 pts» / «18:30 CET». Факт-ячейка ≤ ~9 знаков.
 - Не брали (1 источник/противоречия): Liverpool 8 побед подряд в АПЛ на Boxing Day (только Analyst), Hull 6-е (до поражения от City, после — не подтверждено), Araujo дисквалифицирован (только Metro), счёт 2015 1–0 (нет источника в этом прогоне).
+
+## 2026-12-25 — первый VARiM Stories (Рождество, матчей нет)
+- История: Inter 1–2 Lazio (Supercoppa 22.12) — «10 игр без побед над Inter → финал в San Siro → Lazio, two». Факты из итогов 22.12 (2+ источника): 0 побед в 10 (varim H2H + Sports Mole + Laziali), 1–2, Isaksen дубль (FI + Calciomercato), Lazio без поражений в Serie A 13W 3D (CBS + Laziali + SM). engine/story/data/inter-lazio.json → 2026-12-25/inter-lazio_story.mp4 (22.6 с), slam 11.8 с, обложка/videoCover 12300 мс.
+- Ротация Stories: 25.12 am_michael + tension → далее am_adam + epic, bm_george + phonk.
+- TikTok в Metricool требует tiktokData.title (иначе ошибка «TikTok title is required»).
+- Raw-URL github (raw.githubusercontent.com/affoleh-wq/varim.media/main/...) работает как media для Metricool.
