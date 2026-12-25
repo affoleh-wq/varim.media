@@ -1,0 +1,11 @@
+{"tag":"VARiM STORIES","voice":"am_michael","speed":1.05,"sound":"tension","code":{"home":"INT","away":"LAZ"},"colors":{"home":"#0068a8","away":"#87d8f7"},
+"lines":[
+{"say":"Ten games against Inter.","v":{"crest":["home"],"big":"10 games","size":220,"bigTop":860}},
+{"say":"Lazio won none of them.","cap":"Lazio won 0.","v":{"crest":["away"],"big":"0 wins","size":260,"bigTop":860,"color":"#e60023"}},
+{"say":"Then came a final. At San Siro.","v":{"big":"San Siro","size":220,"bigTop":860,"glow":"#06223a"}},
+{"say":"Same ending, everyone thought.","pause":0.8,"v":{}},
+{"say":"Inter, one.","v":{"big":"1","size":520,"bigTop":620,"color":"#0068a8"}},
+{"say":"Lazio... two.","pause":0.9,"v":{"big":"2","size":620,"bigTop":560,"slam":true,"color":"#ffffff","glow":"#0a3a5a"}},
+{"say":"Isaksen. Twice.","cap":"Isaksen x2","v":{"crest":["home","away"],"crestW":220,"big":"1 – 2","size":260,"bigTop":800}},
+{"say":"Unbeaten in Serie A. Now, a trophy.","v":{"big":"Trophy","size":240,"bigTop":860,"color":"#87d8f7"}},
+{"say":"Can Lazio win the league?","v":{"big":"Title?","size":220,"color":"#ffd400"}}]}
