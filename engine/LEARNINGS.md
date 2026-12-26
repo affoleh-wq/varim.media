@@ -221,3 +221,11 @@
 - Ротация Stories: 25.12 am_michael + tension → далее am_adam + epic, bm_george + phonk.
 - TikTok в Metricool требует tiktokData.title (иначе ошибка «TikTok title is required»).
 - Raw-URL github (raw.githubusercontent.com/affoleh-wq/varim.media/main/...) работает как media для Metricool.
+
+## Итоги на 2026-12-26 (Boxing Day; VARiM Stories-превью; модели нет; данные — веб, 2+ источника)
+- Newcastle – Man City · Premier League (MD17) · KO 2026-12-26 20:00 UTC (Sports Mole 8.00pm + 101GG 8pm GMT) · venue St James' Park · code NEW/MCI · colors #241f20/#6cabdd. Hull–Liverpool (17:30 UTC) уже был в превью 24.12.
+- Story-превью «48 Boxing Day defeats → City 0 wins in 4 away → last year Newcastle 2–1 (Barnes x2)» — engine/story/data/newcastle-city.json → 2026-12-26/newcastle-city_story.mp4 (22.4 с), am_adam + epic, slam 12.23 с, обложка/videoCover 12700 мс. IG REEL + TikTok 13:00. Threads T5 10:00, T2 15:00, T3 20:00.
+- Факты: Newcastle — больше всех поражений на Boxing Day, 48 в истории лиги / 17 в АПЛ (Opta Analyst + 101GG); City без побед в 4 последних выездах D2 L2 (Analyst + Sports Mole); прошлый сезон Newcastle 2–1 City на St James', дубль Barnes (Analyst + SoccerNews + Sports Mole «2-1»); Newcastle 4 победы в 5 последних в лиге (SM + 101GG + Analyst), дома 9 очк. из 8 (SM + 101GG); City 2-е, −6 от Arsenal (SM + 101GG); 100-й матч City 26.12 (Analyst + 101GG). Wissa дисквалифицирован (все).
+- Не брали (1 источник/один автор): City забивали в 35 матчах АПЛ подряд против Newcastle (Analyst и SoccerNews — один автор Harry Carr), Newcastle лучшие в гостях 16 из 8 (101GG), место Newcastle (6-е/8-е расходится), Haaland 15 голов (SM).
+- Ротация Stories дальше: 27.12 bm_george + phonk.
+- Задаче 27.12: итог Newcastle–City (поворот к истории превью) — сильный кандидат для Story.
