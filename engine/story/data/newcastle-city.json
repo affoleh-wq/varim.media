@@ -1,0 +1,12 @@
+{"tag":"VARiM STORIES","voice":"am_adam","speed":1.05,"sound":"epic","code":{"home":"NEW","away":"MCI"},"colors":{"home":"#241f20","away":"#6cabdd"},
+"lines":[
+{"say":"Forty-eight Boxing Day defeats.","cap":"48 Boxing Day defeats.","v":{"crest":["home"],"big":"48","size":420,"bigTop":760,"color":"#e60023"}},
+{"say":"No club has lost more.","v":{"big":"No.1","size":260,"bigTop":860}},
+{"say":"And tonight? Manchester City.","v":{"crest":["away"],"big":"Man City","size":200,"bigTop":860,"glow":"#0b2a40"}},
+{"say":"Easy, right?","pause":0.8,"v":{}},
+{"say":"City haven't won away in four.","cap":"City: 0 wins in 4 away.","v":{"big":"0 in 4","size":260,"bigTop":860,"color":"#6cabdd"}},
+{"say":"And last year, right here...","pause":0.6,"v":{"big":"St James'","size":200,"bigTop":860}},
+{"say":"Newcastle... two.","pause":0.9,"v":{"big":"2","size":620,"bigTop":560,"slam":true,"color":"#ffffff","glow":"#2a2a2a"}},
+{"say":"City, one. Barnes, twice.","cap":"2–1. Barnes x2","v":{"crest":["home","away"],"crestW":220,"big":"2 – 1","size":260,"bigTop":800}},
+{"say":"Boxing Day curse, or City's away blues?","pause":0.5,"v":{}},
+{"say":"Who breaks tonight?","v":{"big":"Who breaks?","size":160,"color":"#ffd400"}}]}
