@@ -231,3 +231,9 @@
 - Ротация Stories дальше: 27.12 bm_george + phonk.
 - Задаче 27.12: итог Newcastle–City (поворот к истории превью) — сильный кандидат для Story.
 - 26.12 итог (баннер 27.12 ~00:35 Chisinau, Reel+Story+Threads+Pinterest): Newcastle 1–2 Man City (101GG + VAVEL + bet365 + La Tercera + NBC; Haaland 17', Doku 44' / Murphy 41' — ESPN + 101GG; конец серии City без побед в 4 выездах). Не брали (1 источник/противоречия): «City вторые» (101GG/beIN vs ESPN 3-е), ошибка Donnarumma. Имя «Man City» с неразрывным пробелом (иначе 2 строки).
+
+## 2026-12-27 — VARiM Stories (матч 26.12, не сегодняшний)
+- История: Hull 1–1 Liverpool — «8 побед подряд на Boxing Day → Gomez за полем на лечении → Egan 1–1». engine/story/data/hull-liverpool.json → 2026-12-27/hull-liverpool_story.mp4 (29.8 с — на пределе, 12 фраз; дальше ≤11), bm_george + phonk, slam 19.06 с, обложка/videoCover 19600 мс. IG REEL + TikTok 13:00. Threads T4 10:00, T5 15:00 (тред), T2 20:00.
+- Факты (2+ источника): 8 побед подряд на Boxing Day в АПЛ, серия прервана (Mykhel пре-матч + Winonbet + Stupiddope «first failure in nine»); Mac Allister 45+1', Egan 60' (Winonbet + Stupiddope); Gomez за полем на лечении при голе (Winonbet + Stupiddope); Hull дома 9 игр без поражений 3W 6D (Winonbet + Stupiddope); Liverpool 4-е, 30 очк., −7 от Arsenal 37 (Winonbet + Stupiddope).
+- Не брали (1 источник): первый гол Liverpool с углового в АПЛ в сезоне (только Stupiddope/Opta). Sunderland 2–0 Everton (600-й матч Moyes) — только IANS.
+- Ротация Stories: 28.12 am_michael + tension. Threads 28.12: день 1 → T2,T3,T4.
