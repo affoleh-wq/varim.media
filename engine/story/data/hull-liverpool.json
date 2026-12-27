@@ -1,0 +1,14 @@
+{"tag":"VARiM STORIES","voice":"bm_george","speed":1.05,"sound":"phonk","code":{"home":"HUL","away":"LIV"},"colors":{"home":"#f5a300","away":"#c8102e"},
+"lines":[
+{"say":"Eight Boxing Days. Eight wins.","cap":"8 Boxing Days. 8 wins.","v":{"crest":["away"],"big":"8/8","size":380,"bigTop":760,"color":"#c8102e"}},
+{"say":"Liverpool were going for nine.","v":{"big":"Nine?","size":300,"bigTop":860}},
+{"say":"Next stop: Hull.","v":{"crest":["home"],"big":"Hull","size":260,"bigTop":860,"glow":"#3a2600"}},
+{"say":"Unbeaten at home all season.","cap":"Hull at home: unbeaten.","v":{"big":"0 losses","size":220,"bigTop":860,"color":"#f5a300"}},
+{"say":"Mac Allister heads Liverpool in.","v":{"big":"0 – 1","size":300,"bigTop":820}},
+{"say":"Then Gomez goes down.","v":{}},
+{"say":"Off the pitch. Treatment.","pause":0.4,"v":{"big":"10 men","size":260,"bigTop":860,"color":"#e60023"}},
+{"say":"Hull cross it in...","pause":0.6,"v":{}},
+{"say":"John Egan!","pause":0.9,"v":{"big":"1 – 1","size":440,"bigTop":620,"slam":true,"color":"#ffffff","glow":"#3a2600"}},
+{"say":"Eight straight. Gone.","v":{"crest":["home","away"],"crestW":220,"big":"1 – 1","size":260,"bigTop":800}},
+{"say":"Seven points off Arsenal now.","cap":"Liverpool: 7 off the top.","v":{"big":"-7","size":360,"bigTop":760,"color":"#c8102e"}},
+{"say":"Fair goal, or should play stop?","v":{"big":"Fair goal?","size":160,"color":"#ffd400"}}]}
