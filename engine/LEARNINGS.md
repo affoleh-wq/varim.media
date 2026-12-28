@@ -237,3 +237,10 @@
 - Факты (2+ источника): 8 побед подряд на Boxing Day в АПЛ, серия прервана (Mykhel пре-матч + Winonbet + Stupiddope «first failure in nine»); Mac Allister 45+1', Egan 60' (Winonbet + Stupiddope); Gomez за полем на лечении при голе (Winonbet + Stupiddope); Hull дома 9 игр без поражений 3W 6D (Winonbet + Stupiddope); Liverpool 4-е, 30 очк., −7 от Arsenal 37 (Winonbet + Stupiddope).
 - Не брали (1 источник): первый гол Liverpool с углового в АПЛ в сезоне (только Stupiddope/Opta). Sunderland 2–0 Everton (600-й матч Moyes) — только IANS.
 - Ротация Stories: 28.12 am_michael + tension. Threads 28.12: день 1 → T2,T3,T4.
+
+## 2026-12-28 — VARiM Stories (матч 27.12, не сегодняшний)
+- История: Man United 2–0 Nottingham Forest (27.12) — «756 дней без гола Rashford за United → последние на Рождество, 0 сухих в 16 → Forest без поражений 5 → Tielemans 47', Rashford, finally 2–0 → сухой матч, 17-е». engine/story/data/manutd-forest.json → 2026-12-28/manutd-forest_story.mp4 (28.8 с, 11 фраз), am_michael + tension, slam 19.76 с, обложка/videoCover 20300 мс. IG REEL + TikTok 13:00. Threads T2 10:00, T3 15:00, T4 20:00.
+- Факты (2+ источника): 2–0 (ESPN + Squawka + beIN + Particle + VAVEL); Tielemans 47' (ESPN + beIN), Rashford через 4 мин (beIN + Squawka + Particle; ESPN 51', beIN-тикер 50' — минуту Rashford не публиковали); 756 дней (ESPN + Squawka + Particle + beIN + Dongqiudi/BBC); первый сухой матч в лиге с 17-й попытки (Squawka + Particle + beIN + ESPN); United 17-е, 14 очк., вне зоны вылета (ESPN + Squawka + Particle); Forest — конец серии из 5 без поражений (ESPN + Squawka + beIN); последние на Рождество (итоги 20.12: Yahoo + bet365 + TNT).
+- Не брали (1 источник): «последние из 92 клубов без сухого» (ESPN), «впервые с 1936 последние на Рождество» (ESPN), вторая победа Pochettino (ESPN), удар Rashford от штанги (ESPN), гол Mount отменён (beIN + NBC-снимок — можно, но не нужен).
+- 27.12 другие: Crystal Palace 1–1 Arsenal (Havertz 71' / Disasi 80' — NBC; счёт NBC + VAVEL), Coventry 1–3 Chelsea (VAVEL). Arsenal +4 от City (NBC).
+- Ротация Stories: 29.12 am_adam + epic. Threads 29.12: день 2 → T5,T2,T3.
