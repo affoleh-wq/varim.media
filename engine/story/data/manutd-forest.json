@@ -1,0 +1,13 @@
+{"tag":"VARiM STORIES","voice":"am_michael","speed":1.05,"sound":"tension","code":{"home":"MUN","away":"NFO"},"colors":{"home":"#da291c","away":"#9e1b32"},
+"lines":[
+{"say":"Seven hundred and fifty-six days.","cap":"756 days.","v":{"big":"756","size":440,"bigTop":700,"color":"#ffd400"}},
+{"say":"No United goal for Marcus Rashford.","v":{"crest":["home"],"big":"0 goals","size":220,"bigTop":860}},
+{"say":"His club? Bottom at Christmas.","v":{"big":"20th","size":360,"bigTop":760,"color":"#e60023"}},
+{"say":"Sixteen games. Not one clean sheet.","cap":"16 games. 0 clean sheets.","v":{"big":"0","size":520,"bigTop":620,"color":"#e60023"}},
+{"say":"Then Forest came to Old Trafford.","v":{"crest":["away"],"big":"Forest","size":240,"bigTop":860,"glow":"#3a0610"}},
+{"say":"Unbeaten in five.","cap":"Unbeaten in 5.","v":{"big":"5","size":480,"bigTop":640}},
+{"say":"Forty-seven minutes. Tielemans.","cap":"47'. Tielemans.","v":{"big":"1 – 0","size":300,"bigTop":760,"color":"#da291c"}},
+{"say":"Four minutes later...","pause":0.8,"v":{}},
+{"say":"Rashford. Finally.","pause":0.9,"v":{"big":"2 – 0","size":420,"bigTop":660,"slam":true,"color":"#ffffff","glow":"#5a0a14"}},
+{"say":"Clean sheet. Out of the drop zone.","v":{"crest":["home"],"crestW":240,"big":"17th","size":300,"bigTop":800}},
+{"say":"Turning point, or false dawn?","v":{"big":"Turning point?","size":150,"color":"#ffd400"}}]}
