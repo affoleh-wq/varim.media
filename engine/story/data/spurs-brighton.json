@@ -1,0 +1,13 @@
+{"tag":"VARiM STORIES","voice":"am_adam","speed":1.05,"sound":"piano","code":{"home":"TOT","away":"BHA"},"colors":{"home":"#132257","away":"#0057b8"},
+"lines":[
+{"say":"Seventeen games. Eleven goals against.","cap":"17 games. 11 conceded.","v":{"big":"11","size":520,"bigTop":620,"color":"#ffd400"}},
+{"say":"The best defence in England.","v":{"crest":["away"],"big":"No. 1","size":300,"bigTop":860}},
+{"say":"Boxing Day at Fulham? Four, nil.","cap":"Fulham 0–4","v":{"big":"0 – 4","size":320,"bigTop":740,"color":"#0057b8"}},
+{"say":"Brighton are third.","v":{"big":"3rd","size":440,"bigTop":680}},
+{"say":"Tonight, they go to Tottenham.","v":{"crest":["home"],"big":"Tonight","size":220,"bigTop":860,"glow":"#0a1430"}},
+{"say":"And in the home dugout...","pause":0.8,"v":{}},
+{"say":"Roberto De Zerbi.","pause":0.9,"v":{"big":"De Zerbi","size":250,"bigTop":760,"slam":true,"color":"#ffffff","glow":"#0a1a40"}},
+{"say":"Brighton's old boss.","v":{"crest":["home","away"],"crestW":220,"big":"Old boss","size":220,"bigTop":800}},
+{"say":"Last time at Spurs? Two, two.","cap":"Last time: 2–2","v":{"big":"2 – 2","size":360,"bigTop":720}},
+{"say":"Win tonight, and Brighton go second.","v":{"big":"2nd?","size":420,"bigTop":680,"color":"#ffd400"}},
+{"say":"Teacher or students. Who wins?","v":{"big":"Who wins?","size":170,"color":"#ffd400"}}]}
