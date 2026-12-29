@@ -191,3 +191,4 @@
 - Не брали (1 источник/расхождения): Arsenal 37 или 38 очк.; Spurs 11-е, 23 очк. (Sportsadda); сухие у Vušković vs Verbruggen.
 - IG-трендовый звук: Metricool — «Instagram audio catalog is not available (403)» → ig_trend_unavailable. В чт/сб можно пробовать снова, при той же ошибке — бросить.
 - Задаче 30.12: итог Spurs–Brighton (поворот к превью) и Everton–City — кандидаты для STORY-SHORT (edm, bm_george).
+- 29.12 итог (баннер 30.12 ~00:30 Chisinau, Reel+Story+Threads+Pinterest): Spurs 1–1 Brighton (beIN + ESPN; Marmoush 4' / Kostoulas 33' — beIN + ESPN + NBC). Не брали (1 источник): Brighton 2-е после матча (только ESPN), «штрафной до свистка» (NBC-сводка).
