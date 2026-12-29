@@ -183,3 +183,11 @@
 - Не брали (1 источник): «последние из 92 клубов без сухого» (ESPN), «впервые с 1936 последние на Рождество» (ESPN), вторая победа Pochettino (ESPN), удар Rashford от штанги (ESPN), гол Mount отменён (beIN + NBC-снимок — можно, но не нужен).
 - 27.12 другие: Crystal Palace 1–1 Arsenal (Havertz 71' / Disasi 80' — NBC; счёт NBC + VAVEL), Coventry 1–3 Chelsea (VAVEL). Arsenal +4 от City (NBC).
 - Ротация Stories: 29.12 am_adam + epic. Threads 29.12: день 2 → T5,T2,T3.
+
+## Итоги на 2026-12-29 (VARiM Stories-превью; модели нет; данные — веб, 2+ источника)
+- Tottenham – Brighton · Premier League (MD18) · KO 2026-12-29 19:30 GMT = 21:30 Chisinau (sportnewsafrica + Sportsadda «7:30pm UK») · code TOT/BHA · colors #132257/#0057b8. Также сегодня Hull–Leeds 19:30 GMT, Everton–Man City 20:15 GMT.
+- Story-превью «17 игр, 11 пропущенных → Fulham 0–4, 3-е → в домашней зоне De Zerbi (slam) → прошлый раз 2–2 → победа = 2-е» — engine/story/data/spurs-brighton.json → 2026-12-29/spurs-brighton_story.mp4 (25.1 с, 11 фраз), am_adam + piano, slam 12.75 с, обложка/videoCover 13300 мс. IG REEL + TikTok 13:00. Threads T2 10:00, T5 15:00 (тред), T3 20:00.
+- Факты: 11 пропущенных за 17, меньше всех (eplnews + Sportsadda + Newsminimalist); 11 сухих в 17 (eplnews; Archysport — 10 в 16 до Fulham); Fulham 0–4 Brighton 26.12 (eplnews + Hardtackle «consecutive 4-0»); 3-е, 33 очк. (eplnews + Sportsadda + Wikipedia); De Zerbi — тренер Spurs, до Hürzeler тренировал Brighton (Sportsadda 29.12 + tottenhamhotspur.com + F365-заголовок 28.12; назначен в 03.2026 — lavenir + ESPN); апрель 2026 Spurs 2–2 Brighton (tottenhamhotspur.com пресс-конф. + Hardtackle); победа выводит на 2-е — City 34 (Sportsadda + таблица Wikipedia).
+- Не брали (1 источник/расхождения): Arsenal 37 или 38 очк.; Spurs 11-е, 23 очк. (Sportsadda); сухие у Vušković vs Verbruggen.
+- IG-трендовый звук: Metricool — «Instagram audio catalog is not available (403)» → ig_trend_unavailable. В чт/сб можно пробовать снова, при той же ошибке — бросить.
+- Задаче 30.12: итог Spurs–Brighton (поворот к превью) и Everton–City — кандидаты для STORY-SHORT (edm, bm_george).
