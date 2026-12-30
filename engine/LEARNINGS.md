@@ -192,3 +192,9 @@
 - IG-трендовый звук: Metricool — «Instagram audio catalog is not available (403)» → ig_trend_unavailable. В чт/сб можно пробовать снова, при той же ошибке — бросить.
 - Задаче 30.12: итог Spurs–Brighton (поворот к превью) и Everton–City — кандидаты для STORY-SHORT (edm, bm_george).
 - 29.12 итог (баннер 30.12 ~00:30 Chisinau, Reel+Story+Threads+Pinterest): Spurs 1–1 Brighton (beIN + ESPN; Marmoush 4' / Kostoulas 33' — beIN + ESPN + NBC). Не брали (1 источник): Brighton 2-е после матча (только ESPN), «штрафной до свистка» (NBC-сводка).
+
+## 2026-12-30 — VARiM Stories (STORY-SHORT, матч 29.12, не сегодняшний)
+- История: Hull 0–5 Leeds — «Hull не проигрывал дома → даже Liverpool 1–1 → Leeds came → Five (slam) → Stach x2 со скамейки → Leeds в топ-4 → contenders or one wild night?». engine/story/data/hull-leeds.json → 2026-12-30/hull-leeds_story.mp4 (16.4 с, 7 фраз, speed 1.12 — первый вариант 19.4 с был длинным для SHORT), bm_george + edm, slam 7.05 с, обложка/videoCover 7600 мс. IG REEL + TikTok 13:00. Threads T2 10:00, T5 15:00 (тред), T4 20:00.
+- Факты (2+ источника): 0–5 (ESPN + 101GG + dave.sport + mysportstab); голы Calvert-Lewin 5' пен., Justin 37', Elvedi 40', Stach 80', 87' (ESPN + 101GG + mysportstab); перерыв 0–3 (dave.sport + mysportstab + минуты); Stach вышел на замену (101GG + dave.sport); конец беспроигрышной домашней серии сезона (101GG + dave.sport); Hull 1–1 Liverpool 26.12 (ESPN + VAVEL); Leeds 6-е до матча (ESPN + VAVEL), после — топ-4, 30 очк. (ESPN-таблица + 101GG + dave.sport). Everton 0–0 Man City 29.12 (ESPN + mancity.com + VAVEL + 112.ua).
+- Не брали (1 источник/расхождение): «9 домашних без поражений» (dave.sport; наши итоги 27.12 давали 9 ещё до Liverpool → было бы 10), «первые 5 голов Leeds в АПЛ с дек. 2020» (только 101GG), выход Stach на 61' (mysportstab, пересказ).
+- Ротация Stories: 31.12 STORY · tension · am_michael, IG-тренд — пробовать ещё раз. Threads 31.12: T2 / T5 / T3.
