@@ -1,0 +1,94 @@
+{
+"tag": "VARiM STORIES",
+"voice": "bm_george",
+"speed": 1.12,
+"sound": "edm",
+"code": {
+"home": "HUL",
+"away": "LEE"
+},
+"colors": {
+"home": "#f5a12d",
+"away": "#1d428a"
+},
+"lines": [
+{
+"say": "Hull had never lost at home.",
+"cap": "0 home defeats.",
+"v": {
+"crest": [
+"home"
+],
+"big": "0",
+"size": 440,
+"bigTop": 860,
+"color": "#f5a12d"
+}
+},
+{
+"say": "Even Liverpool couldn't win there.",
+"cap": "Liverpool: 1–1",
+"v": {
+"big": "1 – 1",
+"size": 340,
+"bigTop": 720
+}
+},
+{
+"say": "Then Leeds came.",
+"pause": 0.5,
+"v": {
+"crest": [
+"away"
+],
+"big": "Leeds",
+"size": 260,
+"bigTop": 860,
+"glow": "#0a1430"
+}
+},
+{
+"say": "Five.",
+"pause": 0.7,
+"v": {
+"big": "0 – 5",
+"size": 380,
+"bigTop": 700,
+"slam": true,
+"color": "#ffffff",
+"glow": "#0a1a40"
+}
+},
+{
+"say": "Two from the bench.",
+"cap": "2 off the bench.",
+"v": {
+"crest": [
+"home",
+"away"
+],
+"crestW": 220,
+"big": "Stach x2",
+"size": 260,
+"bigTop": 800
+}
+},
+{
+"say": "Leeds go top four.",
+"v": {
+"big": "Top 4",
+"size": 340,
+"bigTop": 720,
+"color": "#ffd400"
+}
+},
+{
+"say": "Contenders, or one wild night?",
+"v": {
+"big": "Real or fluke?",
+"size": 150,
+"color": "#ffd400"
+}
+}
+]
+}
