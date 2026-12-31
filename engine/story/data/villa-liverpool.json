@@ -1,0 +1,13 @@
+{"tag":"VARiM STORIES","voice":"am_michael","speed":1.08,"sound":"tension","code":{"home":"AVL","away":"LIV"},"colors":{"home":"#670e36","away":"#c8102e"},
+"lines":[
+{"say":"Thirteen games unbeaten.","cap":"13 unbeaten.","v":{"crest":["home"],"big":"13","size":440,"bigTop":820,"color":"#95bfe5"}},
+{"say":"Villa Park. Two-nil up after twenty-six minutes.","cap":"2–0 up. 26 minutes.","v":{"big":"2 – 0","size":360,"bigTop":720,"color":"#95bfe5"}},
+{"say":"Liverpool looked done.","pause":0.4,"v":{"crest":["away"],"big":"Done?","size":240,"bigTop":860,"glow":"#2a0508"}},
+{"say":"Then Mings saw red.","cap":"40': Mings. Red.","v":{"big":"RED","size":380,"bigTop":720,"color":"#e60023"}},
+{"say":"One back before the break.","v":{"big":"2 – 1","size":360,"bigTop":720}},
+{"say":"And then...","pause":0.6,"v":{}},
+{"say":"Five.","pause":0.8,"v":{"big":"2 – 5","size":400,"bigTop":680,"slam":true,"color":"#ffffff","glow":"#5a0a14"}},
+{"say":"Five unanswered goals.","cap":"5 unanswered.","v":{"crest":["home","away"],"crestW":220,"big":"5 in a row","size":220,"bigTop":800}},
+{"say":"Two down, won by three, away. A Premier League first.","cap":"A Premier League first.","v":{"big":"First ever","size":220,"bigTop":760,"color":"#ffd400"}},
+{"say":"Villa's run is over. Liverpool, top four.","v":{"big":"Top 4","size":340,"bigTop":720,"color":"#c8102e"}},
+{"say":"Comeback of the season?","v":{"big":"Best comeback?","size":150,"color":"#ffd400"}}]}
