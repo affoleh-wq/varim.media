@@ -1,0 +1,17 @@
+{
+"tag": "VARiM STORIES",
+"voice": "am_adam",
+"speed": 1.1,
+"sound": "lofi",
+"code": {"home": "LEE", "away": "EVE"},
+"colors": {"home": "#ffcd00", "away": "#003399"},
+"lines": [
+{"say": "Everton. Eight games. No win.", "cap": "8 games. 0 wins.", "v": {"crest": ["away"], "big": "0 wins", "size": 260, "bigTop": 860, "color": "#e60023"}},
+{"say": "Leeds just put five past Hull.", "cap": "Hull 0–5 Leeds", "v": {"big": "0 – 5", "size": 340, "bigTop": 720}},
+{"say": "Now they're top four.", "v": {"big": "4th", "size": 420, "bigTop": 700, "color": "#ffd400"}},
+{"say": "And at Elland Road?", "pause": 0.6, "v": {"crest": ["home"], "big": "Elland Road", "size": 170, "bigTop": 860, "glow": "#0a1430"}},
+{"say": "Unbeaten. All season.", "pause": 0.7, "v": {"big": "UNBEATEN", "size": 200, "bigTop": 720, "slam": true, "color": "#ffffff", "glow": "#0a1a40"}},
+{"say": "Tonight, Everton walk in.", "cap": "Tonight: Leeds v Everton", "v": {"crest": ["home", "away"], "crestW": 220, "big": "Tonight", "size": 240, "bigTop": 800}},
+{"say": "Streak ends, or statement win?", "v": {"big": "Your call?", "size": 170, "color": "#ffd400"}}
+]
+}
