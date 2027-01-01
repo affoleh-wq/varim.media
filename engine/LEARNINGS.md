@@ -205,3 +205,10 @@
 - Не брали (1 источник): Villa 58 игр без поражений при +2 (Analyst), Iraola впервые обыграл Emery (101GG/Analyst — можно в будущем), Nyoni самый молодой полузащитник-автор гола Liverpool в АПЛ (Analyst), Villa 8-е после матча (Sky). BR ошибочно писал «United 2–0 Fulham».
 - IG-тренд 31.12: снова 403 (audio catalog) → ig_trend_unavailable. Второй отказ подряд — дальше НЕ пробовать (сб 02.01 пропустить).
 - Ротация Stories: 01.01 STORY-SHORT · lofi · am_adam. Threads 01.01: T2 / T5 / T4. Матчи АПЛ: пт 01.01 Leeds–Everton 20:00 UK; сб 02.01 Coventry–Liverpool 15:00; вс 03.01 Man City–Spurs 16:30 (3News, проверить).
+
+## Итоги на 2027-01-01 (VARiM Stories-превью, STORY-SHORT; модели нет; данные — веб, 2+ источника)
+- Leeds – Everton · Premier League (MD19) · KO 2027-01-01 20:00 GMT = 22:00 Chisinau (readeverton + africasoccer + soccernews + Sports Mole) · Elland Road · code LEE/EVE · colors #ffcd00/#003399.
+- Story-short «Everton 0 побед в 8 → Leeds 0–5 в Hull, 4-е → Elland Road: unbeaten all season (slam) → tonight → streak ends or statement?» — engine/story/data/leeds-everton.json → 2027-01-01/leeds-everton_story.mp4 (15.5 с, 7 фраз, speed 1.1), am_adam + lofi, slam 7.95 с, обложка/videoCover 8450 мс. IG REEL + TikTok 13:00. Threads T2 10:00, T5 15:00 (тред), T4 20:00.
+- Факты: Everton 8 матчей лиги без побед, 3D 5L (africasoccer + readeverton + khelnow); Leeds 4-е, 30 очк. (Sports Mole + africasoccer + khelnow); Leeds без домашних поражений в сезоне, 5W 3D (Sports Mole + africasoccer); 4 домашние победы подряд (soccernews + заголовок africasoccer); Hull 0–5 Leeds (readeverton + Sports Mole + наши итоги 30.12).
+- Не брали (1 источник/расхождения): Everton не побеждал на Elland Road с февр. 2021 (SM), ЛЧ впервые с 2000-01 (SM), Leeds впереди Liverpool по разнице (SM), место Everton 13-е/14-е, 1 победа Leeds в 7 последних очных (africasoccer).
+- Задаче 02.01: итог Leeds–Everton (поворот к превью: серия продлилась или оборвалась) — кандидат для STORY · epic · bm_george. IG-тренд 02.01 НЕ пробовать (два отказа 403). Threads 02.01: T2 / T5 / T3.
