@@ -1,0 +1,20 @@
+{
+"tag": "VARiM STORIES",
+"voice": "bm_george",
+"speed": 1.05,
+"sound": "epic",
+"code": {"home": "LIV", "away": "COV"},
+"colors": {"home": "#c8102e", "away": "#59cbe8"},
+"lines": [
+{"say": "Twenty-five years.", "cap": "25 years.", "v": {"big": "25 YEARS", "size": 230, "bigTop": 760, "color": "#59cbe8"}},
+{"say": "That's how long Coventry were gone.", "v": {"crest": ["away"], "big": "Gone", "size": 240, "bigTop": 860}},
+{"say": "Now they're back. And sinking.", "cap": "17th. 16 points.", "v": {"big": "17th", "size": 380, "bigTop": 700, "color": "#e60023"}},
+{"say": "Four defeats in five.", "cap": "4 losses in 5", "v": {"big": "L L D L L", "size": 170, "bigTop": 760, "color": "#e60023"}},
+{"say": "Today? Anfield.", "cap": "Today: Anfield", "pause": 0.5, "v": {"crest": ["home"], "big": "Anfield", "size": 230, "bigTop": 860, "glow": "#3a0610"}},
+{"say": "Liverpool just scored five at Villa.", "cap": "Villa 2–5 Liverpool", "v": {"big": "2 – 5", "size": 340, "bigTop": 720}},
+{"say": "Easy, right?", "pause": 0.8, "v": {}},
+{"say": "Hull said no.", "pause": 0.8, "cap": "Hull 1–1 Liverpool", "v": {"big": "1 – 1", "size": 420, "bigTop": 660, "slam": true, "color": "#ffffff", "glow": "#5a0a14"}},
+{"say": "Coventry sit three points above the drop.", "cap": "+3 above the drop", "v": {"crest": ["home", "away"], "crestW": 220, "big": "+3", "size": 380, "bigTop": 780, "color": "#ffd400"}},
+{"say": "Upset, or another Anfield rout?", "v": {"big": "Your call?", "size": 170, "color": "#ffd400"}}
+]
+}
